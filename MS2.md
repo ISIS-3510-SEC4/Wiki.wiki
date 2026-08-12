@@ -488,10 +488,6 @@ TBD
 
 # 3. Interview Summary Podcast
 
-A podcast-style recording summarizing the most relevant findings from all interviews.
-
-**Maximum duration:** 5 minutes.
-
 **Podcast:**  
 [Link here]
 
@@ -519,10 +515,6 @@ A podcast-style recording summarizing the most relevant findings from all interv
 ---
 
 # 4. Journey Maps
-
-At least two Journey Maps based on evidence collected during the interviews.
-
----
 
 ## Journey Map 1
 
