@@ -580,6 +580,6 @@ The following Wireframe represents the team's first proposed solution.
 # 8. Prototype Video
 
 **Prototype Video:**  
-[www.youtube.com]
+The video with the Wireframe and explanation [here](www.youtube.com)
 
 ---
