@@ -48,8 +48,8 @@ Choosing a conveniente place to meet
 
 ### Interview Evidence
 
-**Full audio or complete transcript:**  
-[Link here]
+**Full interview:**  
+[Link here](https://youtu.be/YvCOt3lGIpM)]
 
 ### Situations
 
@@ -123,7 +123,7 @@ TBD
 
 ### Interview Evidence
 
-**Full audio or complete transcript:**  
+**Full interview:**  
 [Link here]
 
 ### Situations
@@ -198,7 +198,7 @@ TBD
 
 ### Interview Evidence
 
-**Full audio or complete transcript:**  
+**Full interview:**  
 [Link here]
 
 ### Situations
@@ -273,7 +273,7 @@ TBD
 
 ### Interview Evidence
 
-**Full audio or complete transcript:**  
+**Full interview:**  
 [Link here]
 
 ### Situations
@@ -348,7 +348,7 @@ TBD
 
 ### Interview Evidence
 
-**Full audio or complete transcript:**  
+**Full interview:**  
 [Link here]
 
 ### Situations
@@ -423,7 +423,7 @@ TBD
 
 ### Interview Evidence
 
-**Full audio or complete transcript:**  
+**Full interview:**  
 [Link here]
 
 ### Situations
