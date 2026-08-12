@@ -7,7 +7,7 @@
 The four selected problems explored during this Micro Sprint are:
 
 ## Problem 1
-> Choosing a conveniente place to meet
+Choosing a conveniente place to meet
 
 ## Problem 2
 > TBD
