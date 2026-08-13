@@ -112,6 +112,7 @@ They want to avoid spending time traveling to a place that doesn't meet their ex
 ### Summary of the interview
 
 The interview showed that choosing a meeting place can become difficult when the people are located in different areas, transportation limitations or activites planned. The interviewee didn't seem very affected by the problem but still had their concerns about spending good quality time with their family in specific. He also mentioned that online reviews are not always reliable or up to date, which makes choosing new places harder. Overall, the interview suggests that the problem is not simply finding a geographic midpoint, but finding a convenient and trusworthy meeting option for everyone involved.
+
 ---
 
 ## Interview 2
