@@ -131,10 +131,9 @@ The interview showed that choosing a meeting place can become difficult when the
 | 6.| Have you tried joining any student initiatives? | To identify the interviewee's closeness to student initiatives |
 | 7.| Do you think joining a student initiative is easy?| To know the accessibility of student initiatives|
 | 8.| Do you think getting more information about student initiatives or learning about their work is easy?| To know the accessibility of student initiatives|
-| 9.| | |
-| 10.| | To identify the opportunity of a mobile app for the problem.|
-| 11.| | To identify the main pain points from the user's perspective.|
-| 12.| | To identify opportunities for improvement without suggesting a specific solution.|
+| 9.| Do you think that a mobile application could be useful to knwo more about the student initiatives? | To identify the opportunity of a mobile app for the problem.|
+| 10.| What do you think is the worst thing about student initiatives? | To identify the main pain points from the user's perspective.|
+| 11.| What do you think needs to be improved for better communication with student initiatives?| To identify opportunities for improvement without suggesting a specific solution.|
 
 
 ### Interview Evidence
