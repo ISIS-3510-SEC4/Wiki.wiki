@@ -49,66 +49,69 @@ Choosing a conveniente place to meet
 ### Interview Evidence
 
 **Full interview:**  
-[Link here](https://youtu.be/YvCOt3lGIpM)]
+[Link here](https://youtu.be/YvCOt3lGIpM)
 
 ### Situations
 
 #### Situation 1
 
 **Who:**  
-TBD
+The interviewee and family members visiting from another city.
 
 **What:**  
-TBD
+They first decide what activity they want to do and then try to choose a specific place.
 
 **How:**  
-TBD
+They consider their mood, how willing they are to go out, other responsibilities they have during the day, and places they already know.
 
 **Why:**  
-TBD
+They need to find an option that fits the group's current circumstances and preferences.
 
 #### Situation 2
 
 **Who:**  
-TBD
+The interviewee, his mother and his aunts.
 
 **What:**  
-TBD
+They try to find new restaurants or places to visit instead of always going to the same locations.
 
 **How:**  
-TBD
+His mother or aunts usually discover places through social media and suggest them to the rest of the family. They do not normally use a specific tool to compare alternatives
 
 **Why:**  
-TBD
+They want to try new places, but the information available online does not always match the real experience and some places end up being disappointing
 
 #### Situation 3
 
 **Who:**  
-TBD
+The interviewee and family members who are visiting the city.
 
 **What:**  
-TBD
+They evaluate whether a proposed location is convenient for everyone and sometimes change their original plan.
 
 **How:**  
-TBD
+They consider how far the place is, how much time each person has available, other commitments such as medical appointments, traffic and the amount of travel required for each person.
 
 **Why:**  
-TBD
+Some members of the group may not have enough time to travel far and a location that is convenient for one person may be inconvenient for another.
 
 #### Situation 4
 
 **Who:**  
-TBD
+The interviewee and his family
 
 **What:**  
-TBD
+They try to determine whether a restaurant or destination will actually be a good option before going there.
 
 **How:**  
-TBD
+They rely on recommendations, social media and online reviews. However, the interviewee mentioned that some reviews can be outdated or biased.
 
 **Why:**  
-TBD
+They want to avoid spending time traveling to a place that doesn't meet their expectations or turns out be a poor choice
 
+### Summary of the interview
+
+The interview showed that choosing a meeting place can become difficult when the people are located in different areas, transportation limitations or activites planned. The interviewee didn't seem very affected by the problem but still had their concerns about spending good quality time with their family in specific. He also mentioned that online reviews are not always reliable or up to date, which makes choosing new places harder. Overall, the interview suggests that the problem is not simply finding a geographic midpoint, but finding a convenient and trusworthy meeting option for everyone involved.
 ---
 
 ## Interview 2
