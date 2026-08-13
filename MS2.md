@@ -132,6 +132,9 @@ The interview showed that choosing a meeting place can become difficult when the
 | 7.| Do you think joining a student initiative is easy?| To know the accessibility of student initiatives|
 | 8.| Do you think getting more information about student initiatives or learning about their work is easy?| To know the accessibility of student initiatives|
 | 9.| | |
+| 10.| | To identify the opportunity of a mobile app for the problem.|
+| 11.| | To identify the main pain points from the user's perspective.|
+| 12.| | To identify opportunities for improvement without suggesting a specific solution.|
 
 
 ### Interview Evidence
