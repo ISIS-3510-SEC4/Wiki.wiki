@@ -117,6 +117,7 @@ The interview showed that choosing a meeting place can become difficult when the
 ## Interview 2
 
 **Interviewer:** Johan Camilo Murcia Valencia
+
 **Problem:** Look for and pick a student initiative that suits the students
 
 ### Interview Structure
