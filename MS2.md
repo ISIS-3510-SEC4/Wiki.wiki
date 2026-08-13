@@ -10,8 +10,7 @@ The four selected problems explored during this Micro Sprint are:
 Choosing a conveniente place to meet
 
 ## Problem 2
-> TBD
-
+Look for and pick a student initiative that suits the students
 ## Problem 3
 > TBD
 
@@ -117,13 +116,23 @@ The interview showed that choosing a meeting place can become difficult when the
 
 ## Interview 2
 
-**Interviewer:** TBD  
-**Problem:** TBD   
+**Interviewer:** Johan Camilo Murcia Valencia
+**Problem:** Look for and pick a student initiative that suits the students
 
 ### Interview Structure
 
 | # | Question | Purpose |
 |---|---|---|
+| 1.| Tell me about yourself, do you have skills or projects you want to do at university that aren’t within the reach of your major? | To understand the interviweee general context.|
+| 2.| Have you ever wanted to have a space to break out of your routine or to work on projects that help you improve your skills?| To lay the groundwork for the topic and present the concept of student initiative.|
+| 3.| Do you know what a student initiative is or have you ever been in one?| To identify the interviewee's level of knowledge about student initiatives |
+| 4.| Do you know how many students initiatives are? | To amplified the main topic.|
+| 5.| Have you ever been interested in any student initiative?| To know the interviewee's interests |
+| 6.| Have you tried joining any student initiatives? | To identify the interviewee's closeness to student initiatives |
+| 7.| Do you think joining a student initiative is easy?| To know the accessibility of student initiatives|
+| 8.| Do you think getting more information about student initiatives or learning about their work is easy?| To know the accessibility of student initiatives|
+| 9.| | |
+
 
 ### Interview Evidence
 
