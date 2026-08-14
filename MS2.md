@@ -211,19 +211,19 @@ TBD
 
 |#| Question | Purpose |
 |---|---|---|
-|1| ¿Dónde vives actualmente y dónde suelen vivir tus amigos? | Establecer contexto geográfico y dispersión social. |
-|2| Cuando te desplazas hacia Bogotá, ¿cuánto te demoras aproximadamente? | Medir fricción por tiempos de viaje y tráfico. |
-|3| ¿Con qué frecuencia tienes que ir a Bogotá por razones sociales para encontrarte con gente? | Evaluar frecuencia del hábito de desplazamiento social. |
-|4| Cuando te encuentras con gente, ¿usualmente quién se desplaza hacia quién? ¿Te toca a ti ir lejos o ellos van hacia ti? | Identificar patrones y asimetría en la logística del viaje. |
-|5| La última vez que alguien que vivía lejos y tú se encontraron, ¿cómo acordaron un lugar para verse? | Revelar el proceso real de toma de decisiones. |
-|6| ¿Usualmente terminan saliendo a qué estilo de lugares? ¿En sus casas o en sitios intermedios como centros comerciales o restaurantes? | Conocer los tipos de destinos elegidos habitualmente. |
-|7| En el tema familiar, ¿cómo lo manejan? ¿Suelen verse con tu familia? ¿Quién va dónde quién? | Comparar dinámicas sociales: amigos vs. familia. |
-|8| En esas ocasiones, ¿hay algún problema con el tráfico, el transporte, la distancia o los horarios? | Detectar los principales puntos de dolor al desplazarse. |
+|1| ¿Dónde vives actualmente y dónde suelen vivir tus amigos? | Establecer contexto geográfico y social. |
+|2| Cuando te desplazas hacia Bogotá, ¿cuánto te demoras aproximadamente? | Medir fricción por tiempos y tráfico. |
+|3| ¿Con qué frecuencia tienes que ir a Bogotá por razones sociales para encontrarte con gente? | Evaluar frecuencia de desplazamiento social. |
+|4| Cuando te encuentras con gente, ¿usualmente quién se desplaza hacia quién? ¿Te toca a ti ir lejos o ellos van hacia ti? | Identificar desbalances en planeación. |
+|5| La última vez que alguien que vivía lejos y tú se encontraron, ¿cómo acordaron un lugar para verse? | Entender el proceso de toma de decisiones. |
+|6| ¿Usualmente terminan saliendo a qué estilo de lugares? ¿En sus casas o en sitios intermedios como centros comerciales o restaurantes? | Conocer tipos de destinos. |
+|7| En el tema familiar, ¿cómo lo manejan? ¿Suelen verse con tu familia? ¿Quién va dónde quién? | Comparar dinámicas sociales. |
+|8| En esas ocasiones, ¿hay algún problema con el tráfico, el transporte, la distancia o los horarios? | Detectar principales puntos de dolor al desplazarse. |
 |9| Cuando se reúnen con otras personas, ¿lo hacen en un lugar concreto y fijo que ya conocen, o procuran buscar sitios nuevos para experimentar? | Evaluar la apertura a descubrir nuevos lugares. |
-|10| ¿Quién se encarga de buscar ese sitio? | Identificar el rol del organizador o líder logístico. |
-|11| En el dilema de encontrar un lugar, ¿consideras que hay alguna comparativa de quién se traslada o tarda más y quién pone más esfuerzo, o crees que pasa desapercibido? | Validar si la desigualdad en el esfuerzo genera molestia. |
+|10| ¿Quién se encarga de buscar ese sitio? | Identificar el rol del organizador. |
+|11| En el dilema de encontrar un lugar, ¿consideras que hay alguna comparativa de quién se traslada o tarda más y quién pone más esfuerzo, o crees que pasa desapercibido? | Validar si la diferencia en el esfuerzo genera molestias. |
 |12| ¿Considerarías el trayecto como parte de la actividad misma, como algo inherente que se sobreentiende que tiene que suceder? | Determinar si el viaje es visto como un problema o una norma. |
-|13| ¿Te parece que es una idea relevante para hacer un proyecto dedicado a esto que le dé más calidad de vida a las personas, o deberíamos utilizar nuestros esfuerzos y recursos en problemáticas que puedan ayudar a más gente? | Validar directamente la necesidad de la solución propuesta. |
+|13| ¿Te parece que es una idea relevante para hacer un proyecto dedicado a esto que le dé más calidad de vida a las personas, o deberíamos utilizar nuestros esfuerzos y recursos en problemáticas que puedan ayudar a más gente? | Validar la necesidad de propoer una solución. |
 
 ### Interview Evidence
 
