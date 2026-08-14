@@ -299,8 +299,8 @@ Existing navigation tools already solve this issue, and travel time is accepted 
 
 ## Interview 4
 
-**Interviewer:** TBD  
-**Problem:** TBD   
+**Interviewer:** Michelle Casallas  
+**Problem:** alta de conexión entre estudiantes que tienen materiales que ya no necesitan y estudiantes que podrían reutilizarlos, y qué obstáculos dificultan ese intercambio   
 
 ### Interview Structure
 
