@@ -556,9 +556,7 @@ TBD
 
 **Problem:**  Choosing a convenient place to meet between people
 
-![Journey Map 1](
-<img width="1920" height="1080" alt="Teal and Green Modern Customer Journey Map Brainstorm" src="https://github.com/user-attachments/assets/03fe7a32-a40a-40d5-8b3b-3bc50257c549" />
-)
+![Journey Map 1]
 <img width="1920" height="1080" alt="Teal and Green Modern Customer Journey Map Brainstorm" src="https://github.com/user-attachments/assets/f91fe71e-7717-4a22-ba8d-a9248ff10bea" />
 
 ---
