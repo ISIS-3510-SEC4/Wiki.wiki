@@ -227,11 +227,14 @@ TBD
 
 ### Interview Evidence
 
-**Full interview:**  
+**Full interview and transcript:**  
 [InterviewWithJU.mp3](https://github.com/user-attachments/files/31055299/InterviewWithJU.mp3)
+[transcripcion.pdf](https://github.com/user-attachments/files/31055702/transcripcion.pdf)
 
-### Summary
-[summary.mp3](https://github.com/user-attachments/files/31055340/summary.mp3)
+### Summary and transcript
+[summary.mp3](https://github.com/user-attachments/files/31055340/summary
+[Takeaways.txt](https://github.com/user-attachments/files/31055684/Takeaways.txt)
+.mp3)
 
 
 ### Situations
