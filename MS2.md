@@ -7,7 +7,7 @@
 The four selected problems explored during this Micro Sprint are:
 
 ## Problem 1
-Choosing a conveniente place to meet
+Choosing a convenient place to meet between people
 
 ## Problem 2
 Look for and pick a student initiative that suits the students
@@ -26,7 +26,7 @@ Look for and pick a student initiative that suits the students
 ## Interview 1
 
 **Interviewer:** Juan Eduardo Briceño Toro  
-**Problem:** Choosing a conveniente place to meet
+**Problem:** Choosing a convenient place to meet
 
 ### Interview Structure
 
@@ -204,76 +204,93 @@ TBD
 
 ## Interview 3
 
-**Interviewer:** TBD  
-**Problem:** TBD   
+**Interviewer:** Juan David Uribe  
+**Problem:** Choosing a convenient place to meet
 
 ### Interview Structure
 
-| # | Question | Purpose |
+|#| Question | Purpose |
 |---|---|---|
+|1| ¿Dónde vives actualmente y dónde suelen vivir tus amigos? | Establecer contexto geográfico y dispersión social. |
+|2| Cuando te desplazas hacia Bogotá, ¿cuánto te demoras aproximadamente? | Medir fricción por tiempos de viaje y tráfico. |
+|3| ¿Con qué frecuencia tienes que ir a Bogotá por razones sociales para encontrarte con gente? | Evaluar frecuencia del hábito de desplazamiento social. |
+|4| Cuando te encuentras con gente, ¿usualmente quién se desplaza hacia quién? ¿Te toca a ti ir lejos o ellos van hacia ti? | Identificar patrones y asimetría en la logística del viaje. |
+|5| La última vez que alguien que vivía lejos y tú se encontraron, ¿cómo acordaron un lugar para verse? | Revelar el proceso real de toma de decisiones. |
+|6| ¿Usualmente terminan saliendo a qué estilo de lugares? ¿En sus casas o en sitios intermedios como centros comerciales o restaurantes? | Conocer los tipos de destinos elegidos habitualmente. |
+|7| En el tema familiar, ¿cómo lo manejan? ¿Suelen verse con tu familia? ¿Quién va dónde quién? | Comparar dinámicas sociales: amigos vs. familia. |
+|8| En esas ocasiones, ¿hay algún problema con el tráfico, el transporte, la distancia o los horarios? | Detectar los principales puntos de dolor al desplazarse. |
+|9| Cuando se reúnen con otras personas, ¿lo hacen en un lugar concreto y fijo que ya conocen, o procuran buscar sitios nuevos para experimentar? | Evaluar la apertura a descubrir nuevos lugares. |
+|10| ¿Quién se encarga de buscar ese sitio? | Identificar el rol del organizador o líder logístico. |
+|11| En el dilema de encontrar un lugar, ¿consideras que hay alguna comparativa de quién se traslada o tarda más y quién pone más esfuerzo, o crees que pasa desapercibido? | Validar si la desigualdad en el esfuerzo genera molestia. |
+|12| ¿Considerarías el trayecto como parte de la actividad misma, como algo inherente que se sobreentiende que tiene que suceder? | Determinar si el viaje es visto como un problema o una norma. |
+|13| ¿Te parece que es una idea relevante para hacer un proyecto dedicado a esto que le dé más calidad de vida a las personas, o deberíamos utilizar nuestros esfuerzos y recursos en problemáticas que puedan ayudar a más gente? | Validar directamente la necesidad de la solución propuesta. |
 
 ### Interview Evidence
 
 **Full interview:**  
-[Link here]
+[InterviewWithJU.mp3](https://github.com/user-attachments/files/31055299/InterviewWithJU.mp3)
+
+### Summary
+[summary.mp3](https://github.com/user-attachments/files/31055340/summary.mp3)
+
 
 ### Situations
 
 #### Situation 1
 
 **Who:** 
-TBD
-  
+Maria Alejandra, who lives in Chía.
+
 **What:** 
-TBD  
+Commuting from Chía to Bogotá 2–3 times a week for social reasons.
 
 **How:** 
-TBD  
+By road, facing 40-minute to 2-hour travel times depending on traffic.
 
 **Why:** 
-TBD
+Her friends live in Bogotá and it also offers a wider variety of places and activities compared to Chía.
 
 #### Situation 2
 
 **Who:** 
-TBD
-  
+Maria Alejandra and her friends.
+
 **What:** 
-TBD  
+Selecting a place to meet for social outings.
 
 **How:** 
-TBD  
+The person most interested in the activity chooses the place, usually using Google Maps to check route and traffic.
 
 **Why:** 
-TBD
+The quality of the activity matters more than finding an exact midpoint on the map.
 
 #### Situation 3
 
 **Who:** 
-TBD
-  
+Maria Alejandra and her extended family.
+
 **What:** 
-TBD  
+Organizing and attending family gatherings.
 
 **How:** 
-TBD  
+The host family sets the gathering at their home, and others travel to that location.
 
 **Why:** 
-TBD
+Family events rely on familiar, pre-established homes rather than exploring new public sites.
 
 #### Situation 4
 
 **Who:** 
-TBD
-  
+Maria Alejandra (as a developer and target user).
+
 **What:** 
-TBD  
+Evaluating the need for a dedicated midpoint-planning, new place suggesting, mobile app.
 
 **How:** 
-TBD  
+By comparing the app's offered value against already existing tools like Google Maps and mechanisms like current social habits and expectations.
 
 **Why:** 
-TBD
+Existing navigation tools already solve this issue, and travel time is accepted as an inherent part of going out.
 
 ---
 
