@@ -147,38 +147,38 @@ The interview showed that choosing a meeting place can become difficult when the
 #### Situation 1
 
 **Who:** 
-TBD
-  
+The interviewed and his friend.
+
 **What:** 
-TBD  
+Created a student initiative on their own.
 
 **How:** 
-TBD  
+Doing some projects and working together.
 
 **Why:** 
-TBD
+They felt that there were no student initiatives that could help them.
 
 #### Situation 2
 
 **Who:** 
-TBD
+The interviwed.
   
 **What:** 
-TBD  
+Get mad with the student initiatives
 
 **How:** 
-TBD  
+By being rejected so many times on his major.
 
 **Why:** 
-TBD
+The initiatives thought it wasn't so good
 
 #### Situation 3
 
 **Who:** 
-TBD
+The int
   
 **What:** 
-TBD  
+
 
 **How:** 
 TBD  
