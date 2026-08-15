@@ -139,8 +139,8 @@ The interview showed that choosing a meeting place can become difficult when the
 
 ### Interview Evidence
 
-**Full interview:**  
-[[Link here]](https://github.com/ISIS-3510-SEC4/Wiki/wiki/Second-interview-Transcript)
+**Full interview transcrypt:**  
+[Link here](https://github.com/ISIS-3510-SEC4/Wiki/wiki/Second-interview-Transcript)
 
 ### Situations
 
@@ -175,32 +175,36 @@ The initiatives thought it wasn't so good
 #### Situation 3
 
 **Who:** 
-The int
-  
-**What:** 
+The initiatives
 
+**What:** 
+They have not been transparent with communication.
 
 **How:** 
-TBD  
+They do not respond to students' emails in a timely manner.
 
 **Why:** 
-TBD
+They don't have good communication systems.
 
 #### Situation 4
 
 **Who:** 
-TBD
+Robocol initiative
   
 **What:** 
-TBD  
+They angered the interviewee after looking into his initiative.
 
 **How:** 
-TBD  
+For cancelling the only meeting I could attend. 
 
 **Why:** 
-TBD
+The other meeting was more beneficial for the majority of students.
 
 ---
+
+### Summary of the interview
+
+The interwie highlighted the main barriers students face when trying to join university student initiatives. The interviwed shared his frustrating journey of facing multiple rejections, poor communication, and sudden rule changes when trying to enter major groups like Robocol and Oasis, which eventually led him to co-create his own initiative, CodeLab. To fix these systemic issues, he suggested that initiatives need greater transparency with written guidelines, better follow-up with applicants, ways to accommodate students with limited time, and a centralized app integrated with the university to streamline the application process.
 
 ## Interview 3
 
