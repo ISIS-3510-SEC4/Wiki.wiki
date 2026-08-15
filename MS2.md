@@ -11,6 +11,7 @@ Choosing a convenient place to meet between people
 
 ## Problem 2
 Look for and pick a student initiative that suits the students
+
 ## Problem 3
 Slow and unclear communication during emergencies on the Uniandes campus.
 
