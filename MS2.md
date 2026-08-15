@@ -304,78 +304,100 @@ Existing navigation tools already solve this issue, and travel time is accepted 
 
 ---
 
-## Interview 4
+
 
 **Interviewer:** Michelle Casallas  
-**Problem:** alta de conexión entre estudiantes que tienen materiales que ya no necesitan y estudiantes que podrían reutilizarlos, y qué obstáculos dificultan ese intercambio   
+**Problem:** Difficulty finding, reusing, and exchanging leftover materials from Architecture and Design projects at Uniandes.
 
 ### Interview Structure
 
 | # | Question | Purpose |
 |---|---|---|
+| 1 | What is your name, what did you study, and what is your relationship with the Design program at Uniandes? | To understand the interviewee's background and relationship with the context being studied. |
+| 2 | What types of projects did you usually work on during your degree that required physical materials? | To understand the types of projects and materials involved in the problem. |
+| 3 | Thinking about your last project, what materials did you use and what happened to the materials you had left over? | To obtain a real and recent experience related to leftover materials. |
+| 4 | Have you ever ended up with materials that could still be useful but you did not know what to do with them? | To identify whether the problem of unused but potentially reusable materials actually occurs. |
+| 5 | If yes, what did you do with those materials and why did you decide to do that? | To understand the interviewee's current behavior and decision-making process. |
+| 6 | Have you ever kept materials from previous projects because you thought you might use them later? What eventually happened to them? | To identify whether storage and accumulation are part of the problem. |
+| 7 | Have you ever needed a material for a project and ended up buying it even though another student might already have had it? | To understand whether students have difficulty finding materials that already exist within the university. |
+| 8 | Have you ever given, sold, or exchanged leftover materials with another student? How did you find that person? | To identify existing methods for exchanging or transferring materials between students. |
+| 9 | Have you ever known that a material could be useful to someone else but not known who might need it? | To identify the potential gap between students who have leftover materials and students who need them. |
+| 10 | What do you think makes it difficult to reuse materials that already exist within the university? | To identify barriers such as lack of information, organization, time, storage, or communication. |
+| 11 | What is the biggest problem you have experienced with project materials: getting them, paying for them, storing them, reusing them, getting rid of them, or finding someone who needs them? Why? | To identify and prioritize the main pain point from the user's perspective. |
+| 12 | If there were a platform exclusively for Architecture and Design students where you could publish materials you no longer need and find materials offered by other students, what would you think about it? | To explore the user's reaction to a potential solution after understanding the existing problem. |
+| 13 | What would such a platform need to offer for you to actually use it? | To identify the features and conditions required for adoption without assuming a specific solution. |
+| 14 | What could make you choose not to use such a platform and instead buy or throw away the material? | To identify barriers, concerns, and reasons why the proposed solution might fail. |
+| 15 | If you could change one thing about the way project materials are currently managed at the university, what would you change? | To identify the most important opportunity for improvement from the user's perspective. |
 
 ### Interview Evidence
 
 **Full interview:**  
-[Link here]
+
+[final.mp3](https://github.com/user-attachments/files/31095529/final.mp3)
+
 
 ### Situations
 
 #### Situation 1
 
-**Who:** 
-TBD
-  
-**What:** 
-TBD  
+**Who:**  
+Valentina Zapata, a Design graduate from Uniandes.
 
-**How:** 
-TBD  
+**What:**  
+She worked on projects that required physical materials, particularly prototypes made with wood and later jewelry projects.
 
-**Why:** 
-TBD
+**How:**  
+She acquired materials for each project and often ended up with leftover pieces or materials after completing the work.
+
+**Why:**  
+Different courses required specific physical materials, and some projects involved expensive materials where even small mistakes could result in having to discard the material and start again.
 
 #### Situation 2
 
-**Who:** 
-TBD
-  
-**What:** 
-TBD  
+**Who:**  
+The interviewee and other Design students.
 
-**How:** 
-TBD  
+**What:**  
+Students accumulate leftover materials from previous projects.
 
-**Why:** 
-TBD
+**How:**  
+Valentina would often keep materials because she thought they could be useful in a future project. However, these materials could accumulate and create significant disorder, making it difficult to know what was available.
+
+**Why:**  
+The materials could still have value, but there was no easy way to organize them or determine whether another student needed them.
 
 #### Situation 3
 
-**Who:** 
-TBD
-  
-**What:** 
-TBD  
+**Who:**  
+The interviewee and other students working on projects.
 
-**How:** 
-TBD  
+**What:**  
+Students sometimes need materials that another student may already have but end up purchasing them anyway.
 
-**Why:** 
-TBD
+**How:**  
+When a material is needed quickly, students usually rely on what they know or can access immediately. They may not know which other students have leftover materials or how to find them.
+
+**Why:**  
+There is no simple way to connect students who have materials they no longer need with students who are looking for those materials. Buying new material can therefore be easier and faster.
 
 #### Situation 4
 
-**Who:** 
-TBD
-  
-**What:** 
-TBD  
+**Who:**  
+The interviewee and other Design students.
 
-**How:** 
-TBD  
+**What:**  
+Students have leftover materials that could potentially be reused by someone else, but these materials may eventually be stored indefinitely or discarded.
 
-**Why:** 
-TBD
+**How:**  
+Valentina mentioned that she sometimes knew that materials could be useful but did not know who might need them. Informal exchanges generally happened between friends or classmates who happened to know what each other was working on.
+
+**Why:**  
+The lack of an organized way to make materials visible to other students makes reuse more difficult and contributes to waste and unnecessary spending.
+
+### Summary of the interview
+
+The interview showed that leftover materials are a recurring issue in Design projects, particularly in courses involving prototyping with wood and jewelry. The interviewee identified **disorder and accumulation of materials** as important problems, while also highlighting the high cost of some materials. In jewelry projects, even a small mistake could result in having to discard an expensive material and start again.
+
 
 ---
 
