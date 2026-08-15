@@ -617,8 +617,7 @@ In the interview, Adelaida Rodriguez (a 7th semester Architecture students) remi
 **Problem:**  Choosing a convenient place to meet between people
 
 Journey Map 1
-<img width="2000" height="500" alt="Teal and Green Modern Customer Journey Map Brainstorm" src="https://github.com/user-attachments/assets/f91fe71e-7717-4a22-ba8d-a9248ff10bea" />
-[Clearer image](https://canva.link/uyavn8mzp9u8ch8)
+<img width="3286" height="3052" alt="Idea Book Whiteboard in Blue Yellow Sticky Notes Style" src="https://github.com/user-attachments/assets/dca20f56-9192-4897-892d-54a0edd73a9f" />
 ---
 
 ## Journey Map 2
