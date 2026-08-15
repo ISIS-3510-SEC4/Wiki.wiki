@@ -596,9 +596,12 @@ Journey Map 1
 
 ## Journey Map 2
 
-**Problem:** TBD   
+**Problem:** Look for and pick a student initiative that suits the students 
 
-![Journey Map 2](IMAGE-LINK-HERE)
+<img width="1920" height="500" alt="Customer Journey Map" src="https://github.com/user-attachments/assets/b18da2d1-7774-4e3f-8c2b-d1debe893058" />
+
+[More clear image](https://canva.link/s9p903rpoc72m7c)
+
 
 # 5. Brainstorming Process
 
