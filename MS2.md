@@ -625,7 +625,7 @@ Journey Map 1
 **Problem:** Look for and pick a student initiative that suits the students
 
 Journey Map 2
-<img width="1920" height="500" alt="Customer Journey Map" src="https://github.com/user-attachments/assets/b18da2d1-7774-4e3f-8c2b-d1debe893058" />
+<img width="1920" height="800" alt="Customer Journey Map" src="https://github.com/user-attachments/assets/b18da2d1-7774-4e3f-8c2b-d1debe893058" />
 [Clearer image](https://canva.link/s9p903rpoc72m7c)
 
 ---
