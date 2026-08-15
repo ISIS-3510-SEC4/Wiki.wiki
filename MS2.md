@@ -652,7 +652,7 @@ The brainstorming process was based on:
 
 # 6. Wireframe
 
-The following Wireframe represents the team's first proposed solution.
+The following Wireframe represents the first proposed solution.
 
 ## Prototype
 
