@@ -634,7 +634,7 @@ The following Wireframe represents the team's first proposed solution.
 
 ## Prototype
 
-![Wireframe](https://www.figma.com/community/file/1670309885308554719/prototipo-1-moviles)
+[Wireframe](https://www.figma.com/community/file/1670309885308554719/prototipo-1-moviles)
 
 
 
