@@ -617,7 +617,7 @@ In the interview, Adelaida Rodriguez (a 7th semester Architecture students) remi
 **Problem:**  Choosing a convenient place to meet between people
 
 Journey Map 1
-<img width="3286" height="3052" alt="Idea Book Whiteboard in Blue Yellow Sticky Notes Style" src="https://github.com/user-attachments/assets/dca20f56-9192-4897-892d-54a0edd73a9f" />
+<img width="1920" height="500" alt="Idea Book Whiteboard in Blue Yellow Sticky Notes Style" src="https://github.com/user-attachments/assets/dca20f56-9192-4897-892d-54a0edd73a9f" />
 ---
 
 ## Journey Map 2
@@ -662,6 +662,6 @@ The following Wireframe represents the first proposed solution.
 # 7. Prototype Video
 
 **Prototype Video:**  
-The video with the Wireframe and explanation [here](https://www.youtube.com)
+The video with the Wireframe and explanation [here](https://www.youtube.com/watch?v=MDINHJQFjLA)
 
 ---
