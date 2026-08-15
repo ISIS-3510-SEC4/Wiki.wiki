@@ -618,7 +618,7 @@ In the interview, Adelaida Rodriguez (a 7th semester Architecture students) remi
 
 Journey Map 1
 <img width="2000" height="500" alt="Teal and Green Modern Customer Journey Map Brainstorm" src="https://github.com/user-attachments/assets/f91fe71e-7717-4a22-ba8d-a9248ff10bea" />
-[More clear image](https://canva.link/uyavn8mzp9u8ch8)
+[Clearer image](https://canva.link/uyavn8mzp9u8ch8)
 ---
 
 ## Journey Map 2
@@ -627,7 +627,7 @@ Journey Map 1
 
 Journey Map 2
 <img width="1920" height="500" alt="Customer Journey Map" src="https://github.com/user-attachments/assets/b18da2d1-7774-4e3f-8c2b-d1debe893058" />
-[More clear image](https://canva.link/s9p903rpoc72m7c)
+[Clearer image](https://canva.link/s9p903rpoc72m7c)
 
 ---
 
