@@ -16,7 +16,7 @@ Look for and pick a student initiative that suits the students
 Slow and unclear communication during emergencies on the Uniandes campus.
 
 ## Problem 4
-> TBD
+Waste generated in the Arquitecture and Design building on the Uniandes campus.
 
 ---
 
@@ -483,76 +483,91 @@ Overall, the interview identified problems related to communication speed, acces
 
 ## Interview 6
 
-**Interviewer:** TBD  
-**Problem:** TBD   
+**Interviewer:** Santiago Alvarez Ramirez 
+**Problem:** Waste generated in the Architecture and Design building.  
 
 ### Interview Structure
 
 | # | Question | Purpose |
 |---|---|---|
+|  1  |  What is your name, what do you study and in which semester are you? |  Determine who the person being interviewed is and posible relevance to the topic the interview is about |
+|  2  | What types of projects do you usually work on in your degree that require physical materials?  | Identify the type of projects they are involved in and the relevance of physical materials in them.  |
+|  3  | Thinking about your most recent project, what materials did you use, and what happened to the materials you had left over?  | Identify the purpose and use given to the leftovers of the materials at the end of a project |
+|  4  |  Have you ever ended up with materials that could still be useful, but you no longer knew what to do with them? | Find out whether students have useful leftover materials that they don't know how to reuse, and understand what they currently do with them.  |
+|  5  | Have you ever had to store materials from previous projects because you thought they might be useful later?  | Discover whether students keep materials for future projects, where they store them, and whether storing them actually leads to reuse or simply accumulation.  |
+|  6  | Have you ever needed a material for a project and ended up buying it even though another student might already have had it?  | Check if students cooperate with each other and incentivize reusing materials between each other |
+|  7  | Have you ever given away, sold, or exchanged materials that you no longer needed with another student?  | Determine whether students already give away, sell, or exchange materials and understand how these interactions currently happen.  |
+|  8  | Have you ever known that a material could be useful to someone, but not known who might need it?  | Check if students are aware of the possible necessity and usefulness of a material that someone could have, showing disconnect between the students  |
+|  9  | What do you think makes it most difficult to reuse materials that already exist within the university?  |  Identify barriers that could lead to bigger problems that we could anticipate |
+|  10  | If you had to choose, what is currently the biggest problem you have with materials: getting them, paying for them, storing them, reusing them, getting rid of them, or finding someone who needs them? Why?  | This helps prioritize and identify the main problem that the students have |
+|  11  | Imagine there were a platform exclusively for Architecture and Design students where you could post materials you no longer need and find materials that other students are offering. What would you think of the idea?  | Check if the idea being thought out by the team could potentially be useful, or the team should pivot to a different topic.  |
+|  12  | What would a platform like this need to offer for you to actually decide to use it?  | Understand what would make the proposed platform genuinely useful and worth using.  |
+|  13  | What might make you prefer not to use it and simply buy or throw away the material instead?  | Understand why a student might choose to keep buying or throwing materials away instead of using a sharing platform: make this a thing to watch out for doing development  |
+|  14 | If you could change one thing about the way project materials are currently managed at the university, what would you change?  | Check out how would the current students could change the experience and maybe put some priority to the idea.   |
+|  15  | Is there anything else you have experienced regarding the materials used for your projects that you think would be important for us to know?  | Give extra information that could be useful to the team: this information would not be covered by the previous questions   |
 
 ### Interview Evidence
 
 **Full interview:**  
-[Link here]
+[Interview](https://youtu.be/dPnUzXVTgGc)
 
 ### Situations
 
 #### Situation 1
 
 **Who:** 
-TBD
+The interviewed and other Arquitecture students
   
 **What:** 
-TBD  
+They need to purchase materials such as cardboard, wood, foam board, acrylic, paper or other materials required for their projects.  
 
 **How:** 
-TBD  
+They usually buy them in specialized stores or nearby establishments. Sometimes they buy more material than necessary because they are unsure about the exact amount they will use.
 
 **Why:** 
-TBD
+They need to have enough material to complete their projects but buying more than necessary can increase their expenses.
 
 #### Situation 2
 
 **Who:** 
-TBD
+The cleaning staff at the building
   
 **What:** 
-TBD  
+They finished the semester and there is lots of materials and projects left in the building, without use or need for them.
 
 **How:** 
-TBD  
+ Everything that is left within the building that does not belong to the classroom is thrown away into the garbage.  
 
 **Why:** 
-TBD
+To prevent the accumulation of materials and models within the building, making it harder to store things next semester and less clean.
 
 #### Situation 3
 
 **Who:** 
-TBD
+The students of Arquitecture
   
 **What:** 
-TBD  
+They have finished all of their projects, but the realized that they have plenty materials around that are not going to be needed by them  
 
 **How:** 
-TBD  
+They are left within the building instead of reusing them or donating them to other students that might find further use for them.  
 
 **Why:** 
-TBD
+They think they don't need them, and they simply just leave them in the building knowing the protocol that is followed at the end of the semester.
 
 #### Situation 4
 
 **Who:** 
-TBD
+The interviewed and similar students and teachers
   
 **What:** 
-TBD  
+They see all of the materials that could be used and are left; however, these materials are abandoned.  
 
 **How:** 
-TBD  
+ Before the cleanup protocol, they walk through the building looking for potential things that could still be used.
 
 **Why:** 
-TBD
+Having these materials means that in the future, they don't need to buy more materials, using money and generating waste; instead, they are able to use them and help the environment (and their wallets). 
 
 ---
 
