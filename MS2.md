@@ -569,6 +569,12 @@ They see all of the materials that could be used and are left; however, these ma
 **Why:** 
 Having these materials means that in the future, they don't need to buy more materials, using money and generating waste; instead, they are able to use them and help the environment (and their wallets). 
 
+
+### Summary of the Interview
+
+ In the interview, Adelaida Rodriguez (a 7th semester Architecture students) reminisces on the projects she has done in the past the material left to waste. She explains that there tends to be leftovers of materials at the end of the projects, and that nothing really valuable is actually done with them: most of the time they are completely thrown away. She tries to keep her materials and reuse them for future projects (or give them to someone else is needed), but she is just one, and the total waste generated at the end of the cycles at the University is met with a building full of materials. She told us that, at the end of the semester, the cleaning staff is ordered to throw out all type of things within the classrooms that don't belong there: models, saved materials, printed paper and more: all completely gone to the trash. Because of this, the staff and the teachers incentivize students to check out the different rooms in the building for any useful materials they could find, in hope of reducing the waste generated. 
+
+After this talk, we proposed the idea of an app that could help manage the wastes generated and she was fascinated. But for it to be useful she made clear some do's and don'ts: the app has to guarantee the materials are in good shape, show the measurements of them, be able to match with people, and maybe show potential materials needed for the different classes offered by the corresponding programs. Finally, she gave us an interesting insight that could change the way we think the project: nowadays, a lot of students are using materials such as 3D printing or robots, materials that the recycling and reusing process are harder to handle, and that if we want to make a successful app, having them in mind could provide very important.
 ---
 
 # 3. Interview Summary Podcast
