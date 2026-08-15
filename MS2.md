@@ -12,7 +12,7 @@ Choosing a convenient place to meet between people
 ## Problem 2
 Look for and pick a student initiative that suits the students
 ## Problem 3
-> TBD
+> Slow and unclear communication during emergencies on the Uniandes campus.
 
 ## Problem 4
 > TBD
@@ -374,78 +374,107 @@ TBD
 
 ## Interview 5
 
-**Interviewer:** TBD  
-**Problem:** TBD   
+**Interviewer:** Laura Sofia Vallejo  
+**Problem:** Slow and unclear communication during emergencies on the Uniandes campus..
 
 ### Interview Structure
 
 | # | Question | Purpose |
 |---|---|---|
+| 1 | Tell me a little about your experience as a student brigade member at Uniandes. How long were you part of the brigade and what were your main responsibilities? | To understand the interviewee's background, experience, and role within the student brigade. |
+| 2 | What types of emergency or risk situations were you prepared to respond to on campus? | To understand the types of situations the brigade was expected to handle. |
+| 3 | Tell me about the last emergency situation you remember responding to as a brigade member. What happened? | To obtain a real experience related to the problem instead of relying only on hypothetical situations. |
+| 4 | Where were you, what was happening, and who was involved in that situation? | To understand the context and the people involved in an emergency situation. |
+| 5 | How did you find out that there was an emergency that required the brigade's intervention? | To understand how emergency situations were initially detected and communicated. |
+| 6 | Once you found out about the situation, what did you do? Can you describe the process step by step? | To understand the response process and identify the different stages involved. |
+| 7 | How did the brigade members communicate with each other and with the university personnel responsible for the emergency? | To identify the communication channels and coordination mechanisms used by the brigade. |
+| 8 | How long did it usually take for the information about an emergency to reach you? Did you ever feel that the information arrived too late? | To identify potential delays and problems with the speed of communication. |
+| 9 | What information did you need in order to respond appropriately to an emergency? | To identify the information requirements of brigade members when responding to an emergency. |
+| 10 | Were there situations in which you had to act without having enough information about what was happening? What happened? | To identify problems caused by incomplete or unclear information. |
+| 11 | What was the most difficult or stressful part of responding to an emergency as a student brigade member? | To identify the main pain points from the interviewee's perspective. |
+| 12 | From your experience, did students generally know what to do or who to contact when an emergency occurred? | To understand the level of awareness among the university community regarding emergency procedures. |
+| 13 | Did you notice situations where students made it more difficult to assist the person affected? Can you tell me about one? | To understand how the community's behavior can affect emergency response. |
+| 14 | What happened when someone, for example, fainted on campus? How did the people nearby usually react? | To explore a specific emergency scenario and understand the behavior of bystanders. |
+| 15 | Did professors generally know which protocols they were supposed to follow during an emergency? | To identify possible gaps in professors' knowledge of emergency procedures. |
+| 16 | What changed, as far as you know, after the student brigade stopped operating? | To understand the consequences of removing the student brigade without assuming what those consequences were. |
+| 17 | What emergency communication or response mechanisms are currently available on campus, according to what you know? | To understand the current situation and compare it with the previous system. |
+| 18 | If an emergency happened on campus today, what would you do and what would you expect the university to do? | To understand current expectations and possible gaps in the emergency response process. |
+| 19 | From your experience, what was the biggest problem with communicating and responding to emergencies on campus? | To identify the main problem from the interviewee's perspective. |
+| 20 | If you could change one thing about the way emergencies are communicated or handled at the university, what would you change and why? | To identify opportunities for improvement without suggesting a specific solution. |
 
 ### Interview Evidence
 
 **Full interview:**  
-[Link here]
+[[Link here](https://youtu.be/_pGcDiFlTvs)]
 
 ### Situations
 
 #### Situation 1
 
-**Who:** 
-TBD
-  
-**What:** 
-TBD  
+**Who:**  
+The student brigade member, security guards, and people responsible for responding to the emergency.
 
-**How:** 
-TBD  
+**What:**  
+An emergency occurs on campus and the information needs to reach the people who can provide assistance.
 
-**Why:** 
-TBD
+**How:**  
+The emergency is first reported to the security guards. They then have to go and confirm what is happening before the necessary help is requested.
+
+**Why:**  
+The communication process depends on several steps before the appropriate response can begin, which can make the response slower.
 
 #### Situation 2
 
-**Who:** 
-TBD
-  
-**What:** 
-TBD  
+**Who:**  
+A student experiencing an emergency and other members of the Uniandes community who are nearby.
 
-**How:** 
-TBD  
+**What:**  
+A student needs emergency assistance, but the people nearby do not know which number they should call.
 
-**Why:** 
-TBD
+**How:**  
+Students may not know which emergency communication channel or phone number they are supposed to use, making it difficult to report the situation immediately.
+
+**Why:**  
+The lack of awareness about emergency contact information can delay the communication of the situation and the arrival of appropriate assistance.
 
 #### Situation 3
 
-**Who:** 
-TBD
-  
-**What:** 
-TBD  
+**Who:**  
+A person who has fainted and the students who are nearby.
 
-**How:** 
-TBD  
+**What:**  
+A student faints and other students gather around the person.
 
-**Why:** 
-TBD
+**How:**  
+Instead of immediately creating space for the affected person and the people providing assistance, several students gather around the situation, creating an agglomeration.
+
+**Why:**  
+Students may not know how they should behave when someone experiences an emergency, which can unintentionally make it more difficult to provide assistance.
 
 #### Situation 4
 
-**Who:** 
-TBD
-  
-**What:** 
-TBD  
+**Who:**  
+Professors and members of the university community during an emergency.
 
-**How:** 
-TBD  
+**What:**  
+An emergency occurs and professors need to respond appropriately according to the university's emergency protocols.
 
-**Why:** 
-TBD
+**How:**  
+According to the interviewee, professors did not always know which protocols they were supposed to follow during an emergency.
 
----
+**Why:**  
+A lack of knowledge about emergency procedures can make coordination and response more difficult when immediate action is required.
+
+### Summary of the Interview
+
+The interview showed that emergency response on campus can be affected by several communication and coordination problems. Mateo, a former student brigade member, identified the slow communication process as one of the main issues. According to him, an emergency first had to be reported to security guards, who then had to confirm the situation before requesting the necessary assistance.
+
+He also explained that many students do not know which number to call in case of an emergency. In addition, when situations such as someone fainting occurred, students often gathered around the affected person, creating an agglomeration that could make it more difficult to provide assistance.
+
+Another important finding was that professors did not always know the protocols they were supposed to follow during an emergency.
+
+Overall, the interview identified problems related to communication speed, access to emergency channels, knowledge of emergency protocols, and the behavior of the university community during emergency situations.
+
 
 ## Interview 6
 
