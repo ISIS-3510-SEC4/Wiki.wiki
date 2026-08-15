@@ -583,28 +583,8 @@ In the interview, Adelaida Rodriguez (a 7th semester Architecture students) remi
 # 3. Interview Summary Podcast
 
 **Podcast:**  
-[Link here]
+[Link here](https://www.youtube.com/watch?v=l9JQq_nBIjA)
 
-## Main Findings
-
-- TBD
-- TBD
-- TBD
-- TBD
-
-## Main Pain Points
-
-- TBD
-- TBD
-- TBD
-- TBD
-
-## Main Insights
-
-- TBD
-- TBD
-- TBD
-- TBD
 
 ---
 
@@ -633,7 +613,7 @@ Journey Map 2
 
 ## Process
 
-TBD
+The brainstorming session was used to generate a wide range of possible features and approaches for solving the selected problem. Each team member contributed different ideas related to meeting-point calculation, transportation, activity preferences, scheduling, recommendations, and adaptability. The objective was to explore multiple possibilities without immediately judging or limiting them. After collecting the ideas, the team could identify recurring themes such as fair travel effort, transportation constraints, suitable activities, flexible planning, and personalized recommendations.
 
 The brainstorming process was based on:
 
@@ -641,40 +621,24 @@ The brainstorming process was based on:
 - What–How–Why situations
 - Journey Maps
 
+<img width="690" height="825" alt="image" src="https://github.com/user-attachments/assets/99873c7a-890a-4048-8c23-e68aea09b1f6" />
+
+
 ## Solutions
 
 ---
 
-# 6. Selected Solution
-
-## Problem Addressed
-
-TBD
-
-## Proposed Solution
-
-TBD
-
-## Why Was This Solution Selected?
-
-TBD
-
-### Brainstorming Evidence
-TBD
-
----
-
-# 7. Wireframe
+# 6. Wireframe
 
 The following Wireframe represents the team's first proposed solution.
 
 ## Prototype
 
-![Wireframe](LINK)
+![Wireframe](https://www.figma.com/community/file/1670309885308554719/prototipo-1-moviles)
 
 
 
-# 8. Prototype Video
+# 7. Prototype Video
 
 **Prototype Video:**  
 The video with the Wireframe and explanation [here](https://www.youtube.com)
