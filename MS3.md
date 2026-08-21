@@ -103,19 +103,25 @@ Each criterion is scored from:
 
 The following  empathy maps describe a different prospective of a potential users, the empathy maps are presented below:
 
-### Empathy Map 1 - Shakira
+### Empathy Map 1 - Juan
+<img width="740" height="503" alt="image" src="https://github.com/user-attachments/assets/10ae3a9f-358a-4b70-be83-ba4bfefe4151" />
 
 ### Empathy Map 2 - Chester
 Chester is a student who hangs out with his friends every weekend, but lives far away from them.
+<img width="734" height="508" alt="image" src="https://github.com/user-attachments/assets/f5627b4d-2ee5-458d-a696-9a89ddc620dc" />
 
-<img width="1128" height="782" alt="EmpathyMap" src="https://github.com/user-attachments/assets/af75993b-657e-4718-af34-0fe16749c845" />
+### Empathy Map 3 - Lucia
+<img width="730" height="502" alt="image" src="https://github.com/user-attachments/assets/d2e7415d-7dee-4cf4-bcdc-472032b751a3" />
 
+### Empathy Map 4 - Shakira
+<img width="732" height="494" alt="image" src="https://github.com/user-attachments/assets/8afdc320-4c30-4aa2-ab46-0c113c950ecc" />
 
-### Empathy Map 3
+### Empathy Map 5 - Mariana
+<img width="739" height="500" alt="image" src="https://github.com/user-attachments/assets/2906247f-36d6-4be5-88a0-595a686eff7c" />
 
-### Empathy Map 4
+### Empathy Map 6 - Catalina
+<img width="739" height="507" alt="image" src="https://github.com/user-attachments/assets/ef8d25ba-08b9-4d17-bb93-235ee6218e13" />
 
-### Empathy Map 5
 
 ## 4. Personas
 
@@ -125,10 +131,125 @@ The 3 different personas where defined and presented below:
 
 ### Persona 1 - Peter Parker
 
-### Persona 2 - 
+### Persona 2 - Ned Leeds
 
-### Persona 3 -
+### Persona 3 - Michelle Jones(MJ)
+
+[Persona3.pdf](https://github.com/user-attachments/files/31316088/Persona3.pdf)
+
 
 ## 5. Solution description
 
 > TODO: Describe the solution, also explain in general how it would be solved.
+
+## Proposed Solution
+
+The proposed solution is a mobile application designed to help groups of people find a fair and convenient meeting point when they are located in different areas.
+
+When planning a meeting, groups often face a coordination problem: each person may be coming from a different location, using different transportation methods, and having different time or travel constraints. As a result, choosing where to meet usually involves long discussions through messaging applications and may result in one or more people having to travel significantly farther than others.
+
+Our application aims to simplify this process by allowing users to create a meeting, invite their friends, and provide their starting locations. Based on this information, the application analyzes the different locations and suggests meeting points that provide a more balanced travel experience for the entire group.
+
+The solution does not focus only on finding the exact geographic midpoint. Instead, it aims to identify a practical meeting point by considering factors such as:
+
+* Estimated travel time for each participant.
+* Distance from each user's starting location.
+* Available transportation options.
+* Differences between participants' travel times.
+* User preferences and constraints.
+* Nearby places where the group can actually meet.
+
+The application can then present several possible locations, allowing users to compare the alternatives and select the option that best fits the group's needs.
+
+<img width="819" height="530" alt="image" src="https://github.com/user-attachments/assets/56b5cb87-e8b2-4256-8c6d-346561d8e390" />
+
+First, a user creates a meeting and invites the people who will participate. Each participant can then provide their current location or select a different starting point, depending on where they will be traveling from.
+
+The system uses this information to analyze the participants' locations and identify possible meeting areas. Rather than simply calculating the geometric center between all locations, the application evaluates how convenient each alternative is for the group.
+
+For example, a geographically central point may not be useful if it is located in a residential area or is difficult to access through public transportation. Therefore, the system searches for real and accessible places near balanced areas, such as cafés, restaurants, parks, shopping centers, or transportation hubs.
+
+For each suggested location, users can see information that helps them understand why it was recommended, such as estimated travel times for each participant and the difference between the longest and shortest journeys.
+
+Finally, the group can compare the available alternatives and select or vote for the preferred meeting location.
+
+## Core Features
+
+The main features of the proposed application are:
+
+### 1. Group Meeting Creation
+
+Users can create a meeting and invite multiple participants to join.
+
+### 2. Starting Location Selection
+
+Each participant can share their current location or choose a different starting location.
+
+This allows the application to calculate the meeting point based on where participants will actually be traveling from.
+
+### 3. Fair Meeting Point Calculation
+
+The system analyzes the locations of all participants and identifies areas that minimize unfair differences in travel time or distance.
+
+The goal is not necessarily for everyone to travel exactly the same distance, but to find a solution that provides the **best possible balance for the group**.
+
+### 4. Practical Place Recommendations
+
+Once balanced meeting areas have been identified, the application suggests real places where the group can meet.
+
+These places may include:
+
+- Cafés
+- Restaurants
+- Parks
+- Shopping centers
+- Study spaces
+- Transportation hubs
+
+### 5. Travel Comparison
+
+Users can compare estimated travel information for each suggested location.
+
+For example:
+
+| Participant | Suggested Place A | Suggested Place B |
+|-------------|-------------------|-------------------|
+| User 1 | 15 min | 25 min |
+| User 2 | 18 min | 14 min |
+| User 3 | 17 min | 20 min |
+
+This makes the recommendation process more transparent and allows the group to understand the trade-offs between different options.
+
+### 6. Group Decision and Voting
+
+Participants can vote for or select their preferred meeting location.
+
+This reduces the need for long conversations and repeated messages when trying to reach an agreement.
+
+## Smart Component
+
+The main smart component of the application is the meeting point recommendation system.
+
+Instead of treating the meeting location as a simple midpoint calculation, the system evaluates multiple factors to determine how suitable a location is for the group.
+
+Conceptually, each possible location can be evaluated according to:
+
+<img width="537" height="401" alt="image" src="https://github.com/user-attachments/assets/c263423f-491a-49e5-874e-579eff155b0d" />
+
+The system can prioritize locations that reduce significant differences between participants' travel times while still providing practical places to meet.
+
+For example, if one suggested location requires one participant to travel 10 minutes and another to travel 50 minutes, it may receive a lower fairness score than a location where all participants travel approximately 20 minutes.
+
+This approach transforms the concept of a simple geographic midpoint into a more meaningful balanced meeting recommendation.
+
+## Expected Value
+
+The proposed application aims to provide value by reducing three main problems identified during the research process:
+
+1. Time spent coordinating: Users do not need to manually compare multiple locations and routes.
+2. Unfair travel distribution: The application helps identify alternatives that avoid placing most of the travel effort on one participant.
+3. Decision-making difficulties: The group can compare objective information and collectively select a meeting location.
+
+Overall, the application seeks to make the process of planning a meeting faster, fairer, and more convenient.
+
+The central value proposition of the solution can be summarized as: Helping groups find not just the geographical midpoint, but the most practical and fair place to meet.
