@@ -30,7 +30,7 @@ The ideas included topics related to:
 * Preferences and cost
 * Group coordination
 
-After generating the ideas, the team grouped related Post-its according to their similarities. This affinity grouping helped identify the main areas that could contribute to the final solution.
+After generating the ideas, the team grouped related Post its according to their similarities. This affinity grouping helped identify the main areas that could contribute to the final solution.
 
 Based on the groups identified during the divergence stage, the team consolidated the ideas into three broader solution concepts.
 
@@ -74,7 +74,7 @@ Possible elements include:
 
 To reduce the alternatives and select the project direction, the team used a **decision matrix**.
 
-Each solution concept was evaluated using criteria related to the findings from MS2 and the requirements of the semester project.
+Each solution concept was evaluated using criteria related to the findings from MS2.
 
 ### Evaluation Scale
 
