@@ -99,8 +99,6 @@ Each criterion is scored from:
 | **Total** | **/30** | **/30** | **/30** |
 ## 3. Empathy maps.
 
->TODO: Create the empathy maps
-
 The following  empathy maps describe a different prospective of a potential users, the empathy maps are presented below:
 
 ### Empathy Map 1 - Juan
@@ -125,24 +123,21 @@ Chester is a student who hangs out with his friends every weekend, but lives far
 
 ## 4. Personas
 
->TODO: Create the last persona
-
 The 3 different personas where defined and presented below:
 
 ### Persona 1 - Peter Parker
-<img width="1488" height="1600" alt="image" src="https://github.com/user-attachments/assets/ceeafae6-e13d-4ffd-af10-56f11ee1e68e" />
-
+<img width="942" height="1017" alt="image" src="https://github.com/user-attachments/assets/ceeafae6-e13d-4ffd-af10-56f11ee1e68e" />
 
 ### Persona 2 - Ned Leeds
 
+<img width="942" height="1017" alt="persona_moviles" src="https://github.com/user-attachments/assets/567a7dcb-ac43-400f-b1ea-9aab76aa59ef" />
+
 ### Persona 3 - Michelle Jones(MJ)
 
-<img width="1488" height="1600" alt="Persona3-1" src="https://github.com/user-attachments/assets/26ea6dc4-8a51-46ce-9f36-228b328738d5" />
+<img width="942" height="1017" alt="Persona3-1" src="https://github.com/user-attachments/assets/26ea6dc4-8a51-46ce-9f36-228b328738d5" />
 
 
 ## 5. Solution description
-
-> TODO: Describe the solution, also explain in general how it would be solved.
 
 ## Proposed Solution
 
