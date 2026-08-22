@@ -2,6 +2,12 @@
 
 ## 1. Brainstorming process.
 
+Before explaining the Brainstorming process we want to talk a little about the selected problem. 
+People starting from different locations may have difficulty choosing a meeting place that is convenient for everyone. The decision can be affected by travel time, transportation conditions, availability, preferences, and the suitability of the destination.
+During MS2, the team identified problems such as unequal travel effort, repeated discussions, last-minute changes, and difficulties finding suitable alternatives.
+
+Now we begin with the MS3!
+
 The team performed a new brainstorming session based on the findings obtained during MS2. The purpose of this activity was to expand the possible approaches to the selected problem and explore smart features that could improve the solution.
 
 The brainstorming was informed by:
@@ -12,12 +18,10 @@ The brainstorming was informed by:
 * Identified pain points
 * User needs and behaviors
 
-Each team member independently proposed possible features and approaches. During this stage, ideas were generated without initially evaluating their feasibility or limiting their scope. Then we decided to group them into various topics to the divergence part.
-
 <img width="1119" height="794" alt="file-566d1193551f6cee550b3242dcb1fdaf" src="https://github.com/user-attachments/assets/e32c0333-febe-4513-b9de-92cf9596face" />
 
 
-## 2. Desicion process.
+## 2. Decision process.
 
 The first part of the process followed a divergent approach. The objective was to generate as many possible ideas as possible before deciding which direction the project should follow not giving importance to the craziness of the idea.
 
@@ -32,7 +36,7 @@ The ideas included topics related to:
 
 After generating the ideas, the team grouped related Post its according to their similarities. This affinity grouping helped identify the main areas that could contribute to the final solution.
 
-Based on the groups identified during the divergence stage, we consolidated the ideas into three broader solution concepts.
+After the divergent brainstorming stage, we grouped similar ideas into broader categories using affinity grouping. This helped organize the alternatives and begin the convergence process, seen in the previous image.
 
 ### Concept A – Fair Meeting Point Finder
 
@@ -98,7 +102,8 @@ Each criterion is scored from:
 | Appropriate semester scope | 5 | 4 | 2 |
 | **Total** | **21/30** | **23/30** | **23/30** |
 
-Based on the decision matrix, ideas B and C obtained the highest and equal scores, while idea A ranked lowest. This aligns with the interviews, where one participant pointed out that the midpoint problem is already solved by Google Maps, which limits the value of idea A. The team therefore chose idea B as the main foundation of the project and incorporated elements from idea C to add the smart features.
+Based on the decision matrix, Concepts B and C obtained the highest score with 23 out of 30 points. Since both alternatives performed similarly, the team carried out an additional qualitative discussion based on the findings from the interviews, journey maps, and the expected evolution of the project throughout the semester. Concept C, the **Smart Meeting Planner**, was selected as the main direction because it addresses the meeting problem more comprehensively by combining fair travel considerations, transportation conditions, place recommendations, user preferences, group coordination, and adaptability to changing circumstances. Elements from Concept B, particularly personalized place and activity recommendations, will be incorporated into the selected solution as key features.
+
 
 ## 3. Empathy maps.
 
@@ -187,7 +192,7 @@ Each participant can share their current location or choose a different starting
 
 This allows the application to calculate the meeting point based on where participants will actually be traveling from.
 
-### 3. Fair Meeting Point Calculation
+### 3. Smart Meeting Area Recommendation
 
 The system analyzes the locations of all participants and identifies areas that minimize unfair differences in travel time or distance.
 
