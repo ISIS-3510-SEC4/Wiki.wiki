@@ -12,14 +12,14 @@ The brainstorming was informed by:
 * Identified pain points
 * User needs and behaviors
 
-Each team member independently proposed possible features and approaches. During this stage, ideas were generated without initially evaluating their feasibility or limiting their scope.
+Each team member independently proposed possible features and approaches. During this stage, ideas were generated without initially evaluating their feasibility or limiting their scope. Then we decided to group them into various topics to the divergence part.
 
 <img width="1119" height="794" alt="file-566d1193551f6cee550b3242dcb1fdaf" src="https://github.com/user-attachments/assets/e32c0333-febe-4513-b9de-92cf9596face" />
 
 
 ## 2. Desicion process.
 
-The first part of the process followed a divergent approach. The objective was to generate as many possible ideas as possible before deciding which direction the project should follow.
+The first part of the process followed a divergent approach. The objective was to generate as many possible ideas as possible before deciding which direction the project should follow not giving importance to the craziness of the idea.
 
 The ideas included topics related to:
 
@@ -32,7 +32,7 @@ The ideas included topics related to:
 
 After generating the ideas, the team grouped related Post its according to their similarities. This affinity grouping helped identify the main areas that could contribute to the final solution.
 
-Based on the groups identified during the divergence stage, the team consolidated the ideas into three broader solution concepts.
+Based on the groups identified during the divergence stage, we consolidated the ideas into three broader solution concepts.
 
 ### Concept A – Fair Meeting Point Finder
 
@@ -90,13 +90,16 @@ Each criterion is scored from:
 
 | Criteria | Fair Meeting Point Finder | Personalized Meeting Recommender | Smart Meeting Planner |
 |---|:---:|:---:|:---:|
-| Addresses interview findings |  |  |  |
-| User value |  |  |  |
-| Mobile relevance |  |  |  |
-| Technical feasibility |  |  |  |
-| Smart-feature potential |  |  |  |
-| Appropriate semester scope |  |  |  |
-| **Total** | **/30** | **/30** | **/30** |
+| Addresses interview findings | 2 | 4 | 5 |
+| User value | 3 | 4 | 4 |
+| Mobile relevance | 4 | 4 | 5 |
+| Technical feasibility | 5 | 3 | 2 |
+| Smart-feature potential | 2 | 4 | 5 |
+| Appropriate semester scope | 5 | 4 | 2 |
+| **Total** | **21/30** | **23/30** | **23/30** |
+
+Based on the decision matrix, ideas B and C obtained the highest and equal scores, while idea A ranked lowest. This aligns with the interviews, where one participant pointed out that the midpoint problem is already solved by Google Maps, which limits the value of idea A. The team therefore chose idea B as the main foundation of the project and incorporated elements from idea C to add the smart features.
+
 ## 3. Empathy maps.
 
 The following  empathy maps describe a different prospective of a potential users, the empathy maps are presented below:
