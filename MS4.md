@@ -10,16 +10,17 @@
 
 ## 2. Analytics Persona
 
->TODO: Create the persona
+<img width="942" height="1017" alt="PersonaSemana4 drawio" src="https://github.com/user-attachments/assets/41d804bc-4d49-4059-a30f-38ef01be5100" />
+
 
 ## 3. Problems-Alternative-Solutions (PAS)
 >TODO: Create 2 PAS per-person
 
 
-|Number | Problems | Alternative | Solutions |
+|Title | Problems | Alternative | Solutions |
 |--- |--- |--- |---|
-| 1. | | | |
-| 2. | | | |
+| 1. Inefficiency of selecting a meeting place. | Choosing a central point that works for everyone is quite exhausting and inefficient. | To put the choice of a meeting point into a vote and decide by majority. | A series of locations that, depending on the day, are equidistant in terms of travel time from everyone.|
+| 2. Little information on what can be done. | If the main plan is cancelled, it is unclear what to do once everyone arrives at the meeting point.| Search social networks or apps for nearby places that might be useful.| Provide a list of places categorized by the type of activity available, including costs and distance, if that information is available.|
 | 3. | | | |
 | 4. | | | |
 | 5. | | | |
