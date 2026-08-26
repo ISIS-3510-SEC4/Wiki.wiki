@@ -44,7 +44,7 @@
 ### Type 1 
 | Number | Question | Why this is a type 1 Question? | Expected usage of the Answer | 
 | --- | --- | --- | --- | 
-| 1. | | | |
+| 1. | What is the average time required for the app to calculate and display a meeting point recommendation? | It is a Type 1 question because it measures the app's telemetry, specifically the response time of one of its main functionalities. | The answer can be used to identity perfomance issues and determine whether the meeting point recomendation process needs to be optimized |
 
 
 ### Type 2 
