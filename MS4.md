@@ -41,13 +41,13 @@
 ## 5. Business Questions
 >TODO: Create 10 business questions 
 
-### Type 1 
+### Type 1: App's telemetry
 | Number | Question | Why this is a type 1 Question? | Expected usage of the Answer | 
 | --- | --- | --- | --- | 
 | 1. | What is the average time required for the app to calculate and display a meeting point recommendation? | It is a Type 1 question because it measures the app's telemetry, specifically the response time of one of its main functionalities. | The answer can be used to identity perfomance issues and determine whether the meeting point recomendation process needs to be optimized |
 
 
-### Type 2 
+### Type 2: Direct user experience improvement
 | Number | Question | Why this is a type 2 Question? | Expected usage of the Answer | 
 | --- | --- | --- | --- | 
 | 1. | How many meeting point recommendations do users usually review before selecting one? | It analyzes how users interact with the recommendation process and can reveal whether the first suggestions are useful enough. | Improve the ranking of meeting point recommendations so users can choose a suitable option faster. |
@@ -55,14 +55,14 @@
 | 3. | At which step do users most frequently abandon the meeting planning process? | It analyzes where users experience difficulties or lose interest while using the app. | Identify problematic screens or interactions and improve the overall planning flow. |
 | 4. | Which meeting point recommendations are most frequently rejected by users before making a final choice? | It helps understand whether the recommendations presented by the app match the users needs and expectations. | Improve how meeting points are ranked and presented to provide more relevant recommendations. |
 
-### Type 3 
+### Type 3: Features analysis
 | Number | Question | Why this is a type 3 Question? | Expected usage of the Answer | 
 | --- | --- | --- | --- | 
-| 1. | | | |
-| 2. | | | |
+| 1. | Which core functionality is used the less per week?| Analyze the fuctionalities and informs about keeping, improving, or removing features.| Low-usage core functionalities can be redesign, dimplified, or deprioritized, allowing to docus on the most valuable features.|
+| 2. | What percentage of daily active users interact with the "map search" feature compared with the list of locations? | It evaluates user adoption of specific features to guide product management decisions on whether to keep, redesign, or deprecate a feature.| If the |
 | 3. | | | |
 
-### Type 4 
+### Type 4: Benefits from data
 | Number | Question | Why this is a type 4 Question? | Expected usage of the Answer | 
 | --- | --- | --- | --- | 
 | 1. | | | |
