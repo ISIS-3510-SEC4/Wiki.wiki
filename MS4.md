@@ -21,8 +21,8 @@
 |--- |--- |--- |---|
 | 1. Inefficiency of selecting a meeting place. | Choosing a central point that works for everyone is quite exhausting and inefficient. | To put the choice of a meeting point into a vote and decide by majority. | A series of locations that, depending on the day, are equidistant in terms of travel time from everyone.|
 | 2. Little information on what can be done. | If the main plan is cancelled, it is unclear what to do once everyone arrives at the meeting point.| Search social networks or apps for nearby places that might be useful.| Provide a list of places categorized by the type of activity available, including costs and distance, if that information is available.|
-| 3. | | | |
-| 4. | | | |
+| 3. Unequal travel effort between participants. | Some meeting locations require one person to travel much farther or spend considerably more time commuting than the others. | Compare router manually in navigation apps and negotiate which person is willing to travel more. | Recommend meeting locations by comparing estimated travel times and transportation options for every participant, prioritizing more balanced alternatives. |
+| 4. Difficulty adapting when conditions change. | A selected meeting point may become incenvenient because of traffic, transportation problems, weather or a participant changing location. | Discuss a new meeting place through messaging apps and manually search for another option. | Recalculate and suggest alternative meeting points when relevant conditions or participants locations change. |
 | 5. | | | |
 | 6. | | | |
 | 7. | | | |
@@ -50,10 +50,10 @@
 ### Type 2 
 | Number | Question | Why this is a type 2 Question? | Expected usage of the Answer | 
 | --- | --- | --- | --- | 
-| 1. | | | |
-| 2. | | | |
-| 3. | | | |
-| 4. | | | |
+| 1. | How many meeting point recommendations do users usually review before selecting one? | It analyzes how users interact with the recommendation process and can reveal whether the first suggestions are useful enough. | Improve the ranking of meeting point recommendations so users can choose a suitable option faster. |
+| 2. | Which step of the meeting planning process takes users the longest to complete? | It focuses on identifying friction during the user experience. | Simplify or redesign the steps that require the most time or effort from users. |
+| 3. | At which step do users most frequently abandon the meeting planning process? | It analyzes where users experience difficulties or lose interest while using the app. | Identify problematic screens or interactions and improve the overall planning flow. |
+| 4. | Which meeting point recommendations are most frequently rejected by users before making a final choice? | It helps understand whether the recommendations presented by the app match the users needs and expectations. | Improve how meeting points are ranked and presented to provide more relevant recommendations. |
 
 ### Type 3 
 | Number | Question | Why this is a type 3 Question? | Expected usage of the Answer | 
