@@ -14,8 +14,6 @@ The solution we propose is a mobile app capable of finding a middle ground betwe
 
 
 ## 3. Problems-Alternative-Solutions (PAS)
->TODO: Create 2 PAS per-person
-
 
 |Title | Problems | Alternative | Solutions |
 |--- |--- |--- |---|
@@ -23,9 +21,9 @@ The solution we propose is a mobile app capable of finding a middle ground betwe
 | 2. Little information on what can be done. | If the main plan is cancelled, it is unclear what to do once everyone arrives at the meeting point.| Search social networks or apps for nearby places that might be useful.| Provide a list of places categorized by the type of activity available, including costs and distance, if that information is available.|
 | 3. Unequal travel effort between participants. | Some meeting locations require one person to travel much farther or spend considerably more time commuting than the others. | Compare router manually in navigation apps and negotiate which person is willing to travel more. | Recommend meeting locations by comparing estimated travel times and transportation options for every participant, prioritizing more balanced alternatives. |
 | 4. Difficulty adapting when conditions change. | A selected meeting point may become incenvenient because of traffic, transportation problems, weather or a participant changing location. | Discuss a new meeting place through messaging apps and manually search for another option. | Recalculate and suggest alternative meeting points when relevant conditions or participants locations change. |
-| 5. | | | |
-| 6. | | | |
-| 7. | | | |
+| 5. Limited budget for the outing. | Some participants may have a limited budget, making certain meeting places or activities inaccessible or uncomfortable for part of the group. | Discuss individual budgets through the group chat or choose the cheapest option suggested by one of the participants. | Allow participants to define a budget range and recommend meeting places and activities that are affordable and suitable for the group. |
+| 6. Difficulty finding the relevant group conversation. | Users may belong to multiple group chats, making it difficult to quickly find the conversation where the outing was planned and access the relevant information. | Search manually through messaging applications to find the correct group and review previous messages for the meeting details. | Centralize meeting information, participants, selected locations, and related decisions within the application so users can easily access all relevant information in one place. |
+| 7. Lack of reminders about planned outings. | Participants may forget the date, time, or location of a planned meeting, especially when the outing is organized several days in advance. | Rely on messages in the group chat or manually create a reminder or calendar event. | Provide automatic reminders and notifications before the meeting, including the confirmed time, location, and relevant travel information. |
 | 8. | | | |
 | 9. | | | |
 | 10. | | | |
