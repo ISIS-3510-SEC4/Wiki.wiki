@@ -3,10 +3,10 @@
 ## 1. Description of the problem and the proposed solution
 
 ### Problem Description
->TODO: Describe the problem
+The problem we have identified centers on the difficulty of finding and agreeing on a meeting place with friends who are far from our current location. So, when we want to meet up with our friends, we find that everyone is in different parts of the city and has different preferences and budgets. This problem becomes even more complex the larger the group of friends is, since reaching a compromise that everyone agrees on can be very tedious.
 
 ### Proposed solution Description
->TODO: Describe the solution
+The solution we propose is a mobile app capable of finding a middle ground between the locations of all the members of a group of friends. This app takes into account each member’s preferences, such as the maximum amount of money they’re willing to spend, the maximum distance they’re willing to travel, the mode of transportation they’re willing to use, and the places they prefer to visit. This app would use the location sensor to determine the exact location of the users and then use the information from the entire group to find the most convenient places for everyone and put them to a vote among the group of friends.
 
 ## 2. Analytics Persona
 
