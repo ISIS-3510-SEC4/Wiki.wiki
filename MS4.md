@@ -37,7 +37,6 @@ The solution we propose is a mobile app capable of finding a middle ground betwe
 
 
 ## 5. Business Questions
->TODO: Create 10 business questions 
 
 ### Type 1: App's telemetry
 | Number | Question | Why this is a type 1 Question? | Expected usage of the Answer | 
@@ -63,13 +62,15 @@ The solution we propose is a mobile app capable of finding a middle ground betwe
 ### Type 4: Benefits from data
 | Number | Question | Why this is a type 4 Question? | Expected usage of the Answer | 
 | --- | --- | --- | --- | 
-| 1. | | | |
+|1. | What are the most frequently selected meeting areas and locations according to users' historical meeting data? | It identifies patterns in the data collected from users' meeting decisions and preferences, generating insights that provide value beyond the app's direct functionality. | The answer can be used to identify popular meeting areas, improve future recommendations, and make data-driven decisions based on users' location preferences. |
 
 
 ### Type *
 | Number | Question | Why this is a type * Question? | Expected usage of the Answer | 
 | --- | --- | --- | --- | 
-| 1. | | | |
+|1. | How do users' location preferences and interaction patterns affect the acceptance rate of meeting point recommendations? | It combines multiple types of business questions, Type 2 because it analyzes the user experience and satisfaction with recommendations, Type 3 because it evaluates the effectiveness of the recommendation feature, and Type 4 because it identifies patterns from users' behavioral and location data. | The answer can be used to improve the recommendation algorithm, personalize future meeting point suggestions, and identify which factors have the greatest influence on users' acceptance of recommendations.|
+
+
 
 ## 6. Visualization Data Map
 >TODO: Create the VD
