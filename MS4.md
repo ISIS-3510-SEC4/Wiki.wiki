@@ -57,7 +57,7 @@ The solution we propose is a mobile app capable of finding a middle ground betwe
 | --- | --- | --- | --- | 
 | 1. | Which core functionality is used the less per week?| Analyze the fuctionalities and informs about keeping, improving, or removing features.| Low-usage core functionalities can be redesign, dimplified, or deprioritized, allowing to docus on the most valuable features.|
 | 2. | What percentage of daily active users interact with the "map search" feature compared with the list of locations? | It evaluates user adoption of specific features to guide product management decisions on whether to keep, redesign, or deprecate a feature.| If the |
-| 3. | | | |
+| 3. | Which transportation related filters are used most frequently when users search for a metting point | It is a Type 3 question because it helps determine which filters are valuable and which ones may need to be updated, added or removed | Use the results to improve the filtering features and prioritize the transportation options that users find most useful |
 
 ### Type 4: Benefits from data
 | Number | Question | Why this is a type 4 Question? | Expected usage of the Answer | 
