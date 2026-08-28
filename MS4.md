@@ -24,13 +24,11 @@ The solution we propose is a mobile app capable of finding a middle ground betwe
 | 5. Limited budget for the outing. | Some participants may have a limited budget, making certain meeting places or activities inaccessible or uncomfortable for part of the group. | Discuss individual budgets through the group chat or choose the cheapest option suggested by one of the participants. | Allow participants to define a budget range and recommend meeting places and activities that are affordable and suitable for the group. |
 | 6. Difficulty finding the relevant group conversation. | Users may belong to multiple group chats, making it difficult to quickly find the conversation where the outing was planned and access the relevant information. | Search manually through messaging applications to find the correct group and review previous messages for the meeting details. | Centralize meeting information, participants, selected locations, and related decisions within the application so users can easily access all relevant information in one place. |
 | 7. Lack of reminders about planned outings. | Participants may forget the date, time, or location of a planned meeting, especially when the outing is organized several days in advance. | Rely on messages in the group chat or manually create a reminder or calendar event. | Provide automatic reminders and notifications before the meeting, including the confirmed time, location, and relevant travel information. |
-| 8. Unfamiliarity with the city | Users may not be locals of the city or not know it very well, resulting in them having a hard time planning | Let the other people that they want to meet with plan the hangout | A suggestion system for the people according to preferences alongside navigation to these places |
+| 8. Lack of familiarity with the city | Users may not be locals of the city or not know it very well, resulting in them having a hard time planning | Let the other people that they want to meet with plan the hangout | A suggestion system for the people according to preferences alongside navigation to these places |
 | 9. A very busy schedule | Having a very busy schedule might make difficult the planned outing, specially the more people that are involved| Set a date, time and place in advance (plenty of time) and try to adjust other personal events around this date | A system that cross-checks the schedule of multiple people and proposes places and times to meet up according to availability |
 | 10. | | | |
-| 11. | | | |
-| 12. | | | |
-
-
+| 11. Difficulty finding activities that match the group's shared interests. | Even when participants agree on a meeting area, it can be difficult to find an activity that everyone is interested in doing. | Ask participants individually what they would like to do and manually search for activities that overlap between their interests. | Allow participants to select their interests and suggest activities or places based on the group's shared interests, then allow the group to vote on the preferred options. |
+| 12. Difficulty finding accessible meeting places. | Some places may not meet the accessibility needs of all participants, such as wheelchair access, accessible restrooms, elevators, or other requirements. | Manually research accessibility information for each potential meeting place or ask the group to suggest accessible locations. | Allow participants to specify accessibility requirements and recommend places that meet the group's accessibility needs. |
 
 ## 4. Context Canvas 
 >TODO: Create the context canvas
@@ -41,7 +39,7 @@ The solution we propose is a mobile app capable of finding a middle ground betwe
 ### Type 1: App's telemetry
 | Number | Question | Why this is a type 1 Question? | Expected usage of the Answer | 
 | --- | --- | --- | --- | 
-| 1. | What is the average time required for the app to calculate and display a meeting point recommendation? | It is a Type 1 question because it measures the app's telemetry, specifically the response time of one of its main functionalities. | The answer can be used to identity perfomance issues and determine whether the meeting point recomendation process needs to be optimized |
+| 1. | What is the average time required for the app to calculate and display a meeting point recommendation? | It is a Type 1 question because it measures the app's telemetry, specifically the response time of one of its main functionalities. | The answer can be used to identity perfomance issues and determine whether the meeting point recommendation process needs to be optimized |
 
 
 ### Type 2: Direct user experience improvement
