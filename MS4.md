@@ -74,4 +74,4 @@ The solution we propose is a mobile app capable of finding a middle ground betwe
 ## 6. Visualization Data Map
 
 <img width="1200" height="700" alt="VDFinal" src="https://github.com/user-attachments/assets/242d45a7-0a45-4a98-8a7a-580ebc5f085d" />
-[More clear image here](https://github.com/user-attachments/assets/242d45a7-0a45-4a98-8a7a-580ebc5f085d)
+[More clear image here](https://github-production-user-asset-6210df.s3.amazonaws.com/136988495/643013065-242d45a7-0a45-4a98-8a7a-580ebc5f085d.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20260829%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260829T061658Z&X-Amz-Expires=300&X-Amz-Signature=9c950d532e0aaa4bfb3ecd70341309f229775a057619f8ded2c125584e675452&X-Amz-SignedHeaders=host&response-content-type=image%2Fpng)
