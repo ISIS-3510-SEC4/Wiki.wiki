@@ -72,4 +72,4 @@ The solution we propose is a mobile app capable of finding a middle ground betwe
 
 ## 6. Visualization Data Map
 
-<img width="1200" height="800" alt="VDFinal" src="https://github.com/user-attachments/assets/242d45a7-0a45-4a98-8a7a-580ebc5f085d" />
+<img width="1200" height="700" alt="VDFinal" src="https://github.com/user-attachments/assets/242d45a7-0a45-4a98-8a7a-580ebc5f085d" />
