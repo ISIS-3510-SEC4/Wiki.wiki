@@ -73,6 +73,5 @@ The solution we propose is a mobile app capable of finding a middle ground betwe
 
 ## 6. Visualization Data Map
 
-<img width="1202" height="802" alt="image" src="https://github.com/user-attachments/assets/6fee619f-6dcd-46ce-98ed-71c465684c56" />
-[Clear image](https://kommodo.ai/i/GlqP2V7tcOWjtUEEctod)
+<img width="1002" height="602" alt="image" src="https://github.com/user-attachments/assets/6fee619f-6dcd-46ce-98ed-71c465684c56" />
 
