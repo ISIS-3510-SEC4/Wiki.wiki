@@ -31,7 +31,8 @@ The solution we propose is a mobile app capable of finding a middle ground betwe
 | 12. Difficulty finding accessible meeting places. | Some places may not meet the accessibility needs of all participants, such as wheelchair access, accessible restrooms, elevators, or other requirements. | Manually research accessibility information for each potential meeting place or ask the group to suggest accessible locations. | Allow participants to specify accessibility requirements and recommend places that meet the group's accessibility needs. |
 
 ## 4. Context Canvas 
->TODO: Create the context canvas
+<img width="2454" height="1270" alt="context drawio" src="https://github.com/user-attachments/assets/2e3ed102-7417-4394-8b79-a54a6cf16021" />
+
 
 
 ## 5. Business Questions
