@@ -4,17 +4,37 @@
 ## 1. Problem, Solution, Revenue Model & Value Proposition
  
 ### Selected Problem
- 
+
+People frequently need to organize in-person meetings with friends, family or colleagues who start from different locations across a city. Choosing where to meet is harder than it looks: a place that is convenient for one person can mean a long, costly trip for another. Deciding fairly requires comparing travel time, transportation options, schedules and personal preferences for every participant at the same time.
+
+Because groups usually solve this informally the process is slow and often unfair for some of the friends. During our MS2 research we identified recurring pain points: unequal travel effort, repeated and circular discussions, last minute changes and difficulty finding suitable alternatives when the first option doesn't work. 
  
 ### Proposed Solution
  
- 
+We propose a mobile application that helps groups meeting from different starting locations choose the most practical and fair place to gather.
+
+The application takes as input the participants starting location, their transportation information and their preferences or constraints. With this data it evaluates candidate meeting areas considering the travel time and distance for every participant not just raw geographic distance and searches for a balanced point that minimizes large differences in travel effort across the group.
+
+It doesn't return a only coordinate, the app shows practical places nearby that are compatible with the group's preferences. It also shows the travel information for each participant and lets the group compare options, vote and select a location together.
+
+## Main Features
+- Group meeting creation
+- Starting location selection for each participant
+-Smart, balanced meeting area recommendation
+- Practical place recommendations based on group preferences
+- Group decision and voting
+
 ### Revenue Model
  
+
  
 ### Value Proposition
  
- 
+The application helps groups find a meeting place that is practical and fair for everyone, instead of simply calculating a geographical midpoint. The value rests on three pillars:
+- **Faster**: Reduces the time spent discussing locations, checking maps separately, sharing options through chat and comparing routes manually.
+- **Fairer**: Reduce extreme travel diferrence and situations where the same person always travels the largest distance.
+- **More convenient**: Deliver actual and accesible places compatble with the group's preference.
+
 ---
  
 ## 2. PAS – Problems, Alternatives and Solutions
