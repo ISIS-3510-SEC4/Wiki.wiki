@@ -1,4 +1,5 @@
 # Sprints
+***
 
 ## Sprint 1
 [View Sprint 1 deliverable](S1)
@@ -15,17 +16,18 @@
 ### Micro Sprint 4 (MS4)
 [View MS4 deliverable](MS4)
 
+***
 ## Sprint 2
 [View Sprint 2 deliverable](S2)
 
 ### Micro Sprint 5 (MS5)
-[View MS1 deliverable](MS5)
+[View MS5 deliverable](MS5)
 
 ### Micro Sprint 6 (MS6)
-[View MS2 deliverable](MS6)
+[View MS6 deliverable](MS6)
 
 ### Micro Sprint 7 (MS7)
-[View MS3 deliverable](MS7)
+[View MS7 deliverable](MS7)
 
 ### Micro Sprint 8 (MS8)
-[View MS4 deliverable](MS8)
+[View MS8 deliverable](MS8)
