@@ -20,14 +20,9 @@
 ## Sprint 2
 [View Sprint 2 deliverable](S2)
 
-### Micro Sprint 5 (MS5)
-[View MS5 deliverable](MS5)
-
 ### Micro Sprint 6 (MS6)
 [View MS6 deliverable](MS6)
 
 ### Micro Sprint 7 (MS7)
 [View MS7 deliverable](MS7)
 
-### Micro Sprint 8 (MS8)
-[View MS8 deliverable](MS8)
