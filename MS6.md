@@ -37,18 +37,22 @@ Show the colors you already selected in Figma.
 
 ### Main Font
 
-**Font:** [Font name]
+**Font:** Inter
 
+<img width="802" height="505" alt="inter" src="https://github.com/user-attachments/assets/de7ddf49-3212-4077-9bce-ddf7ca3780f2" />
+
+### Why did we choose these fonts?
+We chose Inter because it is a clean, sans-serif typeface that ensures high legibility across any screen size without feeling cluttered. From a technical standpoint, Inter features a tall x-height, which significantly improves legibility at small text sizes and on high-density mobile and desktop displays. Its geometric yet neutral construction ensures exceptional readability across complex data-heavy interfaces, dashboards, and long-form reading contexts. Furthermore, its carefully tuned kerning and extensive OpenType feature set (including tabular numbers and stylistic alternates) make it ideal for maintaining consistent alignment and clean hierarchy in dynamic UI components.
 
 ### Secondary 
 
-**Font:** [Font name]
-
+**Font:** Plus Jakarta Sans
 
 ### Why did we choose these fonts?
+We choose this font as a complementary geometric sans-serif to pair with Inter. It brings a slightly warmer, friendlier, and modern personality to our app, maintaining structural harmony with Inter's clean aesthetic. Its distinct geometric character helps establish a clear visual hierarchy, keeping user interfaces engaging.
 
+<img width="801" height="559" alt="plus" src="https://github.com/user-attachments/assets/dfa25336-3c63-4392-b8de-88843840d980" />
 
-![Typography](image-link)
 
 ---
 
