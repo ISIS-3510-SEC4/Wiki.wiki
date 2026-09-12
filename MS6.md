@@ -108,11 +108,23 @@ The prototype was designed in Figma, using the core screens to explain the initi
 
 ---
 
-## 2.5 Navigational Patterns
+## 2.5 Navigation
 
-### Main Navigation Flows
+### Main Navigational Flows
 <img src="https://github.com/user-attachments/assets/a8380466-1432-4f85-8ecf-5538c16ee51b" />
 
 
-### Navigation Rationale
+### Navigational Patterns
+
+| Pattern | Where |
+|---|---|
+| Flat navigation | Bottom nav bar (Home, Meetings, Friends, Profile) |
+| Tabs | Meetings screen: Upcoming / Previous / Canceled |
+| Lateral navigation | Bottom nav destinations, Meetings tabs, Login ↔ Sign Up cross-links |
+| Navigation drawer | Three stripes icon opening the side menu |
+| Forward navigation (content containers) | Event cards (Restaurant Los Andes, Cafetería Doña Blanca) → Meeting Details |
+| Forward navigation (buttons that advance) | "Agendar" → Create Meeting 2, "Votar" → Create Meeting 3, "Login"/"Register" → Home |
+| Reverse navigation (explicit close) | "X" on Meeting Details, "Salir" button on Create Meeting 3 |
+| Content-driven / experience-driven flow | Create Meeting 1 → 2 → 3 flow|
+| Hierarchical navigation | Profile → Edit Profile, Welcome → Login/Register → Home |
 
