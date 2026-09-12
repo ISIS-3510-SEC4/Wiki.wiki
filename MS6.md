@@ -4,13 +4,26 @@
 
 ### Problem
 
+People frequently need to organize in person meeting with friends, family or colleagues who start from different locations across a city. Choosing where to meet is harder than it looks, a place that is convenient for one person can mean a long, costly trip for another. Deciding fairly means comparing travel time, transportation options, schedules and personal preferences for everyone at the same time something groups usually do informally, sharing options in a chat and checking maps separately. This makes the process slow and often unfair, producing recurring pain points. Unequal travel effort, repeated and circular discussions, last minute changes and difficulty finding suitable alternatives. The problema is that a grographic midpoint is not necessarily fair or practical for a meeting point.
+
 ### Our Solution
+
+We propose a mobile application that helps groups meetings from different starting locations to be able to choose the most practical and fair place to gather.
+
+The application takes as input the participants starting location, their transportation information and their preferences or constraints. With this data, it evaluates candidate meeting areas considering the travel time and distance for every participant; not just raw geographic distance and searches for a balanced point that minimizes large differences in travel effort across the group.
+
+It doesn't return just a coordinate: the app shows practical places nearby that are compatible with the group's preferences. It also shows the travel information for each participant and lets the group compare options, vote and select a location together.
 
 ### What Makes Our Solution Different?
 
 | Aspect | Existing map apps | Our application |
 |---|---|---|
-
+| Meeting point logic | Route you to a place you already chose | Suggests where to meet by balancing everyone's travel effort |
+| Fairness | Not considered or at most a plain geographic midpoint | minimizes large differences in travel time between participants |
+| Group coordination | Happens outside the app | A built in feature to let create groups to compare and vote in one place |
+| Recommendations | Generic search results | Practical places filtered by the group's shared preference |
+| Adaptability | Static once a place is chosen | Recalculates alternatives when conditions change |
+| Multiples origins inputs | One starting point at a time | Combines all participants starting locations at once |
 ---
 
 # 2. UI/UX Design
