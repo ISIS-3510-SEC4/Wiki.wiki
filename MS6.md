@@ -104,7 +104,7 @@ We created the UI prototype in Figma.
 
 ### Prototype
 
-[Open Figma prototype](https://www.figma.com/proto/hIGBydtbzmbZN9R1HJ9XZU/Prototipo-1-Moviles?node-id=85-77&p=f&t=wRIh7XiKPShQccoq-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=85%3A77)
+[Open Figma prototype](https://www.figma.com/proto/hIGBydtbzmbZN9R1HJ9XZU/Prototipo-1-Moviles?node-id=85-77&p=f&t=R3ShqG2KuGod2IzM-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=85%3A77)
 
 ---
 
