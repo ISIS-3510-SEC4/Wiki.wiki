@@ -28,7 +28,7 @@ Show the colors you already selected in Figma.
 
 
 
-<img width="1400" height="1000" alt="Espoti Palette" src="https://github.com/user-attachments/assets/77fb3ff9-13d5-4c7c-b9c3-241915b8ac86" />
+<img width="600" height="600" alt="Espoti Palette" src="https://github.com/user-attachments/assets/77fb3ff9-13d5-4c7c-b9c3-241915b8ac86" />
 
 
 [Visualize palette on Coolors](https://coolors.co/582707-ed7d3a-ffeaae-bc7c9c)
