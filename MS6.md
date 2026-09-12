@@ -21,17 +21,20 @@ Show the colors you already selected in Figma.
 
 | Color | Hex Code | Use |
 |---|---|---|
-| Primary | #------ |  |
-| Secondary | #------ |  |
-| Background | #------ |  |
-| Text | #------ |  |
-| Accent | #------ | |
+| Primary | #582707 | Serves as the main highlighting color of the app: from text to navigation   |
+| Secondary | #ED7D3A | Brings a focus to some of the buttons and areas of interest of the users |
+| Accent #1 | #FFEAAE | Contrasts the main color: serves to show smaller, yet important pieces of information |
+| Accent #2 | #BC7C9C | Color that highlights users and images: brings dynamicity to the app |
+
 
 ### Why did we choose these colors?
 
-![Color Palette](image-link)
+<img width="1600" height="1200" alt="Espoti Palette" src="https://github.com/user-attachments/assets/77fb3ff9-13d5-4c7c-b9c3-241915b8ac86" />
 
----
+
+[Visualize palette on Coolors](https://coolors.co/582707-ed7d3a-ffeaae-bc7c9c)
+
+For our color palette, we selected mostly warm colors to create an approachable, trustworthy sense of identity for the application. The combination of brown and cream provides visual comfort and neutrality (complimenting each other), while orange introduces energy and highlights key elements. The purple tone adds personality and visual variety thanks to its cool nature, creating a balance between functionality and friendliness. Overall, the palette supports the idea of meeting and connecting with people by choosing colors that convey feelings of simplicity and comfortability for the users. 
 
 ## 2.2 Typography
 
