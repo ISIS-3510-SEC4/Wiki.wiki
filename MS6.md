@@ -96,7 +96,7 @@ These are images of the app's main tabs; for more details, go to the prototype l
 
 ## 2.4 UI Prototype
 
-We created the UI prototype in Figma.
+The prototype was designed in Figma, using the core screens to explain the initial approach of the application along with its scope.
 
 ### Figma Link
 
