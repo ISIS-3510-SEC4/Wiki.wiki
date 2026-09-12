@@ -110,9 +110,9 @@ The prototype was designed in Figma, using the core screens to explain the initi
 
 ## 2.5 Navigational Patterns
 
-### Main Navigation Flow
+### Main Navigation Flows
+<img src="https://github.com/user-attachments/assets/a8380466-1432-4f85-8ecf-5538c16ee51b" />
 
-![Navigation Flow](image-link)
 
 ### Navigation Rationale
 
