@@ -67,24 +67,29 @@ For example, if a participant changes their starting location, the previously re
 * View 6 - Profile
 <img width="265" height="560" alt="image" src="https://github.com/user-attachments/assets/2f5eaa22-14ab-4b22-8c5a-eef0ea6daf3c" />
 
-* View 7
-> TODO: insert the view of the screen 6
+* View 7 - Edit Profile 
+<img width="399" height="877" alt="image" src="https://github.com/user-attachments/assets/032282e8-f279-4ee1-8d97-254d36a0e2bc" />
 
-* View 8
-> TODO: insert the view of the screen 7
+* View 8 - Create Meeting
+<img width="396" height="876" alt="image" src="https://github.com/user-attachments/assets/fd57b5d5-7bb3-44d8-b7c7-b6db22f37f58" />
 
-* View 9
-> TODO: insert the view of the screen 8
+* View 9 - Create Meeting (Vote)
+<img width="400" height="877" alt="image" src="https://github.com/user-attachments/assets/bbb4c908-7440-4ec7-bd24-2a8d2c77d50b" />
 
-* View 10
-> TODO: insert the view of the screen 9
+* View 10 - Create Meeting (Winner)
+<img width="395" height="876" alt="image" src="https://github.com/user-attachments/assets/48e0208e-f2f6-40a5-b01e-24efa63c9122" />
 
-* View 11
-> TODO: insert the view of the screen 10
-
-* View 12
+* View 11 
 > TODO: insert the view of the screen 11
 
+* View 12 
+> TODO: insert the view of the screen 12
+
+* View 13 
+> TODO: insert the view of the screen 13
+
+* View 14 
+> TODO: insert the view of the screen 14
 
  ## Kotlin: 
 
