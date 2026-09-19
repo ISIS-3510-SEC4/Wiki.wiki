@@ -45,27 +45,25 @@ For example, if a participant changes their starting location, the previously re
 
 
 # 2 Aplications of UX/UI aspects into the app
-
-* View 1
-Flutter:
+## Flutter
+* View 1 - Welcome
 <img width="247" height="530" alt="image" src="https://github.com/user-attachments/assets/73caaec9-5e4c-4d8e-a2eb-e7b3a6a77d79" />
 
-* View 2
-Flutter:
+
+* View 2 - Login and Registration
 <img width="242" height="528" alt="image" src="https://github.com/user-attachments/assets/02effdbc-7989-4f3d-a138-f4c7348d16d6" />
 <img width="245" height="528" alt="image" src="https://github.com/user-attachments/assets/e7990da0-6f90-4ff6-96b6-ee2784a17ef5" />
 
 
-* View 3
-Flutter:
+* View 3 - Homepage
+
 <img width="243" height="528" alt="image" src="https://github.com/user-attachments/assets/63f5710a-06b7-4eec-8e4f-4d08701dea40" />
 
-* View 4
-Flutter:
+
+* View 4 - Meeting
 <img width="260" height="561" alt="image" src="https://github.com/user-attachments/assets/705639fd-c086-4732-b256-3be396efe1e7" />
 
-* View 5
-Flutter:
+* View 5 - Profile
 <img width="265" height="560" alt="image" src="https://github.com/user-attachments/assets/2f5eaa22-14ab-4b22-8c5a-eef0ea6daf3c" />
 
 * View 6
@@ -88,3 +86,18 @@ Flutter:
 
 * View 12
 > TODO: insert the view of the screen 12
+ ## Kotlin: 
+
+<img width="1080" height="2424" alt="image" src="https://github.com/user-attachments/assets/353314e5-9e51-4c0b-b891-f3009dd4828c" />
+Kotlin:
+<img width="1080" height="2424" alt="image" src="https://github.com/user-attachments/assets/0167a80b-c1fe-4f04-8a12-b06409b95be3" />
+<img width="1080" height="2424" alt="image" src="https://github.com/user-attachments/assets/02336301-a34b-4a5b-9599-7894080cd9c1" />
+<img width="1080" height="2424" alt="image" src="https://github.com/user-attachments/assets/4f0d467c-5dbb-4fe3-9f5b-9d4edc5dd644" />
+Kotlin: 
+<img width="1080" height="2424" alt="image" src="https://github.com/user-attachments/assets/87e7fcb3-84ae-4957-b752-ac849a991f10" />
+Kotlin:
+<img width="1080" height="2424" alt="image" src="https://github.com/user-attachments/assets/d053becd-09bb-4137-85b2-a04ddb45aca6" />
+<img width="1080" height="2424" alt="image" src="https://github.com/user-attachments/assets/ab30c5c5-ed04-4748-a8b4-a5ff6775438d" />
+
+
+
