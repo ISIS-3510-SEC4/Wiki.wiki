@@ -50,54 +50,73 @@ For example, if a participant changes their starting location, the previously re
 <img width="247" height="530" alt="image" src="https://github.com/user-attachments/assets/73caaec9-5e4c-4d8e-a2eb-e7b3a6a77d79" />
 
 
-* View 2 - Login and Registration
+* View 2 - Login 
 <img width="242" height="528" alt="image" src="https://github.com/user-attachments/assets/02effdbc-7989-4f3d-a138-f4c7348d16d6" />
+
+*View 3 - Registration
 <img width="245" height="528" alt="image" src="https://github.com/user-attachments/assets/e7990da0-6f90-4ff6-96b6-ee2784a17ef5" />
 
 
-* View 3 - Homepage
+* View 4 - Homepage
 
 <img width="243" height="528" alt="image" src="https://github.com/user-attachments/assets/63f5710a-06b7-4eec-8e4f-4d08701dea40" />
 
 
-* View 4 - Meeting
+* View 5 - Meeting
 <img width="260" height="561" alt="image" src="https://github.com/user-attachments/assets/705639fd-c086-4732-b256-3be396efe1e7" />
 
-* View 5 - Profile
+* View 6 - Profile
 <img width="265" height="560" alt="image" src="https://github.com/user-attachments/assets/2f5eaa22-14ab-4b22-8c5a-eef0ea6daf3c" />
 
-* View 6
+* View 7
 > TODO: insert the view of the screen 6
 
-* View 7
+* View 8
 > TODO: insert the view of the screen 7
 
-* View 8
+* View 9
 > TODO: insert the view of the screen 8
 
-* View 9
+* View 10
 > TODO: insert the view of the screen 9
 
-* View 10
+* View 11
 > TODO: insert the view of the screen 10
 
-* View 11
+* View 12
 > TODO: insert the view of the screen 11
 
-* View 12
-> TODO: insert the view of the screen 12
+
  ## Kotlin: 
 
-<img width="1080" height="2424" alt="image" src="https://github.com/user-attachments/assets/353314e5-9e51-4c0b-b891-f3009dd4828c" />
-Kotlin:
-<img width="1080" height="2424" alt="image" src="https://github.com/user-attachments/assets/0167a80b-c1fe-4f04-8a12-b06409b95be3" />
-<img width="1080" height="2424" alt="image" src="https://github.com/user-attachments/assets/02336301-a34b-4a5b-9599-7894080cd9c1" />
-<img width="1080" height="2424" alt="image" src="https://github.com/user-attachments/assets/4f0d467c-5dbb-4fe3-9f5b-9d4edc5dd644" />
-Kotlin: 
-<img width="1080" height="2424" alt="image" src="https://github.com/user-attachments/assets/87e7fcb3-84ae-4957-b752-ac849a991f10" />
-Kotlin:
-<img width="1080" height="2424" alt="image" src="https://github.com/user-attachments/assets/d053becd-09bb-4137-85b2-a04ddb45aca6" />
-<img width="1080" height="2424" alt="image" src="https://github.com/user-attachments/assets/ab30c5c5-ed04-4748-a8b4-a5ff6775438d" />
+* View 1 - Welcome
+<img width="277" height="569" alt="image" src="https://github.com/user-attachments/assets/de7e75e3-2838-432c-8af6-df67acdcfa96" />
+
+* View 2 - Login
+<img width="274" height="574" alt="image" src="https://github.com/user-attachments/assets/e893545a-e1c1-4ecd-88a4-c894f5aec96a" />
+
+* View 3 - Registration
+<img width="271" height="569" alt="image" src="https://github.com/user-attachments/assets/71b11693-bd88-4a4a-a6da-0de0066adfe9" />
+
+* View 4 - Homepage
+<img width="266" height="565" alt="image" src="https://github.com/user-attachments/assets/03cd40cb-245c-48cb-8db3-cbea3dc85866" />
+
+* View 5 - Meetings 
+<img width="274" height="568" alt="image" src="https://github.com/user-attachments/assets/49da4745-e09d-4a49-b49f-321ec3fca5af" />
+<img width="281" height="572" alt="image" src="https://github.com/user-attachments/assets/18ca3ab2-3318-46a0-9ae2-f80513fdeecf" />
+<img width="273" height="568" alt="image" src="https://github.com/user-attachments/assets/23100a91-2b8e-49bb-af8d-2eaa890b4396" />
+
+* View 6 - Detail of a meeting
+<img width="287" height="571" alt="image" src="https://github.com/user-attachments/assets/893b36b5-1f76-428f-b6b1-b69dd8a729a9" />
+
+*View 7 - Create Meeting (1st Step)
+<img width="275" height="566" alt="image" src="https://github.com/user-attachments/assets/cd98d4ed-62d0-42f9-99d3-9d46a7bc77c8" />
+
+* View 8 - Create Meeting (2nd Step)
+<img width="268" height="568" alt="image" src="https://github.com/user-attachments/assets/7ab0bb2c-cee4-4ebd-9082-eda0c87a8394" />
+
+
+
 
 
 
