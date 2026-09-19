@@ -2,7 +2,7 @@
 
 ---
 
-# 1 Value proposition of the solution
+# 1. Value proposition of the solution
 
 The basic value proposition of Espoti is to help groups find a meeting place that is practical and fair for everyone, instead of simply calculating a geographical midpoint.
 
@@ -68,28 +68,29 @@ For example, if a participant changes their starting location, the previously re
 <img width="265" height="560" alt="image" src="https://github.com/user-attachments/assets/2f5eaa22-14ab-4b22-8c5a-eef0ea6daf3c" />
 
 * View 7 - Edit Profile 
-<img width="399" height="877" alt="image" src="https://github.com/user-attachments/assets/032282e8-f279-4ee1-8d97-254d36a0e2bc" />
+<img width="277" height="569"" alt="image" src="https://github.com/user-attachments/assets/032282e8-f279-4ee1-8d97-254d36a0e2bc" />
 
 * View 8 - Create Meeting
-<img width="396" height="876" alt="image" src="https://github.com/user-attachments/assets/fd57b5d5-7bb3-44d8-b7c7-b6db22f37f58" />
+<img width="277" height="569" alt="image" src="https://github.com/user-attachments/assets/fd57b5d5-7bb3-44d8-b7c7-b6db22f37f58" />
 
 * View 9 - Create Meeting (Vote)
-<img width="400" height="877" alt="image" src="https://github.com/user-attachments/assets/bbb4c908-7440-4ec7-bd24-2a8d2c77d50b" />
+<img width="277" height="569" alt="image" src="https://github.com/user-attachments/assets/bbb4c908-7440-4ec7-bd24-2a8d2c77d50b" />
 
 * View 10 - Create Meeting (Winner)
-<img width="395" height="876" alt="image" src="https://github.com/user-attachments/assets/48e0208e-f2f6-40a5-b01e-24efa63c9122" />
+<img width="277" height="569" alt="image" src="https://github.com/user-attachments/assets/48e0208e-f2f6-40a5-b01e-24efa63c9122" />
 
-* View 11 
-> TODO: insert the view of the screen 11
+* View 11 - Meetings (Previous)
+<img width="277" height="569" alt="WhatsApp Image 2026-09-19 at 03 16 06" src="https://github.com/user-attachments/assets/91f16055-3e2b-4ada-a7da-110156bffe72" />
 
-* View 12 
-> TODO: insert the view of the screen 12
+* View 12 - Meetings (Canceled)
+<img width="277" height="569" alt="WhatsApp Image 2026-09-19 at 03 16 06 (1)" src="https://github.com/user-attachments/assets/0363da7c-a992-4927-a5f6-e00187dc1010" />
 
-* View 13 
-> TODO: insert the view of the screen 13
+* View 13 - Meetings (Detail)
+<img width="277" height="569" alt="WhatsApp Image 2026-09-19 at 03 16 05" src="https://github.com/user-attachments/assets/2fb7759e-01d6-4f73-8046-9fa51671e31c" />
 
-* View 14 
-> TODO: insert the view of the screen 14
+* View 14 - Friends
+<img width="277" height="569" alt="WhatsApp Image 2026-09-19 at 03 16 06 (2)" src="https://github.com/user-attachments/assets/1d30e156-54c0-474e-b422-76a68465a458" />
+
 
  ## Kotlin: 
 
