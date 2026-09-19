@@ -4,11 +4,45 @@
 
 # 1 Value proposition of the solution
 
-> TODO: Complement the value of the solution
+The basic value proposition of Espoti is to help groups find a meeting place that is practical and fair for everyone, instead of simply calculating a geographical midpoint.
+
+The application aims to reduce the time spent coordinating a meeting, avoid situations in which one participant has to make significantly more travel effort than the others and simplify the decision making process by presenting useful alternatives in a single place
 
 ## 1.1 How the smart features help to create value?
 
+The main smart feautre of Espoti is the meeting place recommendation system. 
+
+Instead of proposing a location only according to geographical distance, the application can analyze different factors related to the participants and the possible meeting places. These factors may include travel time, distance, transportation options, user preferences and characteristics of the available places.
+
+This generates value because users do not have to manually compare routes, locations and alternatives between different applications. For example, a place that is geographically central may still be inconvenient if one participant needs significantly more time to reach it. A smarter recommendation can prioritize another location where the difference in travel effort between participants is smaller.
+
+The smart features therefore generate value by:
+
+- Reducing the effort required to compare possible meeting places.
+- Improving fairness between participants.
+- Recommending real and useful places instead of only geographic points.
+- Considering user preferences when suggesting alternatives.
+- Helping the group make a decision using relevant information rather than only intuition.
+- Reducing repeated discussions when choosing where to meet.
+
+
 ## 1.2 How the CAS features help to create value?
+
+Espoti also benefits from Context-Aware System (CAS) features because the usefulness of a meeting recommendation depends strongly on the context of the users.
+
+The application can use contextual information such as:
+
+- The current or selected starting location of each participant.
+- The meeting location and distance from each participant.
+- Estimated travel time.
+- Transportation conditions and available transportation methods.
+- The selected meeting time.
+- Changes in the participants' locations or travel conditions.
+
+By using this contextual information, the application can adapt the information and recommendations shown to the users.
+
+For example, if a participant changes their starting location, the previously recommended meeting point may no longer be fair. The application could recalculate the alternatives based on the new context.
+
 
 # 2 Aplications of UX/UI aspects into the app
 
