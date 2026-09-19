@@ -109,7 +109,7 @@ For example, if a participant changes their starting location, the previously re
 * View 6 - Detail of a meeting
 <img width="287" height="571" alt="image" src="https://github.com/user-attachments/assets/893b36b5-1f76-428f-b6b1-b69dd8a729a9" />
 
-*View 7 - Create Meeting (1st Step)
+* View 7 - Create Meeting (1st Step)
 <img width="275" height="566" alt="image" src="https://github.com/user-attachments/assets/cd98d4ed-62d0-42f9-99d3-9d46a7bc77c8" />
 
 * View 8 - Create Meeting (2nd Step)
