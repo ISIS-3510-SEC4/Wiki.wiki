@@ -53,14 +53,13 @@ For example, if a participant changes their starting location, the previously re
 * View 2 - Login 
 <img width="242" height="528" alt="image" src="https://github.com/user-attachments/assets/02effdbc-7989-4f3d-a138-f4c7348d16d6" />
 
-*View 3 - Registration
+* View 3 - Registration
 <img width="245" height="528" alt="image" src="https://github.com/user-attachments/assets/e7990da0-6f90-4ff6-96b6-ee2784a17ef5" />
 
 
 * View 4 - Homepage
 
 <img width="243" height="528" alt="image" src="https://github.com/user-attachments/assets/63f5710a-06b7-4eec-8e4f-4d08701dea40" />
-
 
 * View 5 - Meeting
 <img width="260" height="561" alt="image" src="https://github.com/user-attachments/assets/705639fd-c086-4732-b256-3be396efe1e7" />
