@@ -26,3 +26,6 @@
 ### Micro Sprint 7 (MS7)
 [View MS7 deliverable](MS7)
 
+***
+## Sprint 3
+[View Sprint 3 deliverable](S3)
